@@ -3,15 +3,47 @@
     "id": "oficina14",
     "nombre": "Oficina 14",
     "conexiones": [
-      { "id": "shopify", "valor": "oficina14.com", "estado": "activa" },
-      { "id": "instagram", "valor": "@oficina14.ia", "estado": "activa" }
+      {
+        "id": "shopify",
+        "valor": "oficina14.com",
+        "estado": "activa"
+      },
+      {
+        "id": "instagram",
+        "valor": "@oficina14.ia",
+        "estado": "activa"
+      }
     ]
   },
   {
     "id": "club-whisky",
     "nombre": "Club Whisky",
     "conexiones": [
-      { "id": "escalafy", "valor": "Club Whisky", "estado": "activa" }
+      {
+        "id": "escalafy",
+        "valor": "Club Whisky",
+        "estado": "activa"
+      },
+      {
+        "id": "meta",
+        "valor": "act_1353772212788366",
+        "estado": "activa"
+      },
+      {
+        "id": "tiendanube",
+        "valor": "clubwhisky.mitiendanube.com",
+        "estado": "activa"
+      },
+      {
+        "id": "instagram",
+        "valor": "Club Whisky",
+        "estado": "pendiente"
+      },
+      {
+        "id": "mercadolibre",
+        "valor": "Club Whisky",
+        "estado": "pendiente"
+      }
     ]
   }
 ]
