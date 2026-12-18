@@ -3,6 +3,8 @@ import { notFound } from 'next/navigation';
 import { uno, todos } from '@/lib/store';
 import { guardarCerebro, sumarMes } from '@/lib/acciones';
 import { Barras } from '@/components/Graficos';
+import Conexiones from '@/components/Conexiones';
+import { clienteCompleto } from '@/lib/sync';
 import { plata, numero, mesCorto, fecha, resumenMetricas } from '@/lib/formato';
 
 export const dynamic = 'force-dynamic';
@@ -16,8 +18,9 @@ const CAMPOS = [
 
 export default async function Cliente({ params }) {
   const { id } = await params;
-  const c = await uno('clientes', id);
-  if (!c) notFound();
+  const base = await uno('clientes', id);
+  if (!base) notFound();
+  const c = await clienteCompleto(base);
   const propuestas = (await todos('propuestas')).filter((p) => p.cliente === id);
   const m = c.metricas || [];
   const r = resumenMetricas(m);
@@ -72,6 +75,7 @@ export default async function Cliente({ params }) {
         </section>
 
         <div>
+          <Conexiones cliente={{ id: c.id, nombre: c.nombre }} conexiones={c.conexiones || []} sincronizado={c.sincronizado} />
           <section className="card">
             <div className="cab"><h2>Notas</h2></div>
             {(cb.notas || []).length ? cb.notas.map((n, i) => (

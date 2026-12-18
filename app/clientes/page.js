@@ -3,11 +3,13 @@ import { todos } from '@/lib/store';
 import { nuevoCliente } from '@/lib/acciones';
 import { Mini } from '@/components/Graficos';
 import { plata, resumenMetricas, mesCorto } from '@/lib/formato';
+import { clienteCompleto } from '@/lib/sync';
+import { porId } from '@/lib/conectores';
 
 export const dynamic = 'force-dynamic';
 
 export default async function Clientes() {
-  const clientes = await todos('clientes');
+  const clientes = await Promise.all((await todos('clientes')).map(clienteCompleto));
   return (
     <>
       <div className="hola">
@@ -32,6 +34,11 @@ export default async function Clientes() {
                 </div>
                 <Mini valores={(c.metricas || []).map((m) => m.facturacion || 0)} />
               </div>
+              {(c.conexiones || []).length > 0 && (
+                <div className="conx">
+                  {c.conexiones.map((x) => { const k = porId(x.id); return k && <span key={x.id} title={`${k.nombre}${x.estado !== 'activa' ? ' (esperando acceso)' : ''}`} className="logo-con" style={{ width: 26, height: 26, fontSize: 10, borderRadius: 8, background: k.color, color: k.tinta || '#fff', opacity: x.estado === 'activa' ? 1 : 0.35 }}>{k.letra}</span>; })}
+                </div>
+              )}
             </Link>
           );
         })}

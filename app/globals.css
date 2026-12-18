@@ -131,3 +131,23 @@ form.f textarea{min-height:84px;resize:vertical}
 @media(max-width:720px){.tabla{font-size:13px}.tabla th,.tabla td{padding:9px 5px}}
 .grid>.card,.grid>section>.card:first-child{margin-top:0}
 @media(max-width:720px){.prop .fila{grid-template-columns:1fr;gap:2px}.prop .fila span{font-size:13px;font-weight:600}.prop .fila+.fila{margin-top:10px}}
+/* conexiones */
+.chip.bad{background:#fde8e8;color:var(--bad)}
+.logo-con{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:11px;font:700 13px var(--f-t);letter-spacing:-.02em}
+.logo-con.g{width:44px;height:44px;font-size:15px}
+.con{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.con:first-of-type{border-top:0}
+.con-t{flex:1;min-width:0;display:grid}.con-t b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.con-t small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+details.menu{position:relative}
+details.menu summary{list-style:none;cursor:pointer;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;color:var(--mut);font-size:18px}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu[open] summary{background:#eef0f6}
+details.menu>div{position:absolute;right:0;top:36px;z-index:5;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px -12px rgba(21,22,43,.3);padding:6px;min-width:190px;display:grid}
+details.menu button{background:none;border:0;text-align:left;padding:10px 12px;border-radius:8px;font:500 14px var(--f-b);cursor:pointer;color:var(--ink)}
+details.menu button:hover{background:#f3f4f8}details.menu button.rojo{color:var(--bad)}
+.nueva{border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+.cat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cat-i{display:grid;justify-items:start;gap:6px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;font:inherit;color:var(--ink)}
+.cat-i:hover{border-color:var(--brand)}.cat-i small{color:var(--mut);font-size:12.5px;line-height:1.35}
+.instr{background:var(--brand2);border-radius:12px;padding:12px 14px;font-size:14px}.instr p{margin-top:4px}
+.conx{display:flex;gap:4px;flex-wrap:wrap}

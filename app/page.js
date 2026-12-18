@@ -3,11 +3,16 @@ import { todos } from '@/lib/store';
 import { decidir } from '@/lib/acciones';
 import { Barras } from '@/components/Graficos';
 import { plata, fecha, resumenMetricas } from '@/lib/formato';
+import { propuestasSync, clienteCompleto } from '@/lib/sync';
 
 export const dynamic = 'force-dynamic';
 
 export default async function Inicio() {
-  const [clientes, propuestas, bitacora, vivos] = await Promise.all([todos('clientes'), todos('propuestas'), todos('bitacora'), todos('vivos')]);
+  const [clientesBase, propuestasApp, bitacora, vivos, nuevas] = await Promise.all([todos('clientes'), todos('propuestas'), todos('bitacora'), todos('vivos'), propuestasSync()]);
+  const clientes = await Promise.all(clientesBase.map(clienteCompleto));
+  // Las propuestas que trae el comité se suman; si ya se decidieron en la app, manda la app.
+  const decididas = new Map(propuestasApp.map((p) => [p.id, p]));
+  const propuestas = [...propuestasApp, ...nuevas.filter((p) => !decididas.has(p.id)).map((p) => ({ estado: 'pendiente', ...p }))];
   const pendientes = propuestas.filter((p) => p.estado === 'pendiente');
   const actual = pendientes[0];
   const nombre = (id) => clientes.find((c) => c.id === id)?.nombre || '';

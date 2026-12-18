@@ -1,0 +1,17 @@
+[
+  {
+    "id": "oficina14",
+    "nombre": "Oficina 14",
+    "conexiones": [
+      { "id": "shopify", "valor": "oficina14.com", "estado": "activa" },
+      { "id": "instagram", "valor": "@oficina14.ia", "estado": "activa" }
+    ]
+  },
+  {
+    "id": "club-whisky",
+    "nombre": "Club Whisky",
+    "conexiones": [
+      { "id": "escalafy", "valor": "Club Whisky", "estado": "activa" }
+    ]
+  }
+]
