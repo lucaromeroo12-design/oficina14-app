@@ -5,7 +5,7 @@ import { NextResponse } from 'next/server';
 // Las rutinas pueden usar /api con Authorization: Bearer <ROUTINE_TOKEN>.
 export async function middleware(req) {
   const { pathname } = req.nextUrl;
-  if (pathname.startsWith('/login') || pathname.startsWith('/api/login')) return NextResponse.next();
+  if (pathname.startsWith('/login') || pathname.startsWith('/api/login') || pathname.startsWith('/p/')) return NextResponse.next();
 
   const auth = req.headers.get('authorization') || '';
   if (pathname.startsWith('/api/') && process.env.ROUTINE_TOKEN && auth === `Bearer ${process.env.ROUTINE_TOKEN}`) return NextResponse.next();

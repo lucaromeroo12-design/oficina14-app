@@ -11,7 +11,7 @@ const LINKS = [
 
 export default function Nav() {
   const p = usePathname();
-  if (p.startsWith('/login')) return null;
+  if (p.startsWith('/login') || p.startsWith('/p/')) return null;
   const activo = (h) => (h === '/' ? p === '/' : p.startsWith(h));
   return (
     <header className="nav">

@@ -4,6 +4,8 @@ import { uno, todos } from '@/lib/store';
 import { guardarCerebro, sumarMes } from '@/lib/acciones';
 import { Barras } from '@/components/Graficos';
 import Conexiones from '@/components/Conexiones';
+import Anuncios from '@/components/Anuncios';
+import PanelCliente from '@/components/PanelCliente';
 import { clienteCompleto } from '@/lib/sync';
 import { plata, numero, mesCorto, fecha, resumenMetricas } from '@/lib/formato';
 
@@ -53,6 +55,8 @@ export default async function Cliente({ params }) {
         </>
       )}
 
+      <Anuncios datos={c.anuncios} />
+
       <div className="grid g2 sec" style={{ alignItems: 'start' }}>
         <section className="card cerebro">
           <div className="cab"><h2>🧠 Cerebro</h2><span className="mut chico">Lo que la IA sabe de esta marca</span></div>
@@ -75,6 +79,7 @@ export default async function Cliente({ params }) {
         </section>
 
         <div>
+          <PanelCliente id={c.id} nombre={c.nombre} token={base.panelToken || null} />
           <Conexiones cliente={{ id: c.id, nombre: c.nombre }} conexiones={c.conexiones || []} sincronizado={c.sincronizado} />
           <section className="card">
             <div className="cab"><h2>Notas</h2></div>

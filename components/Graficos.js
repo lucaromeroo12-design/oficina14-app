@@ -1,9 +1,11 @@
 import { plata, mesCorto } from '@/lib/formato';
 
 // Barras por mes. La última barra se resalta. Con "linea" dibuja además la inversión.
-export function Barras({ datos, valor = 'facturacion', linea, alto = 240 }) {
+export function Barras({ datos, valor = 'facturacion', linea, alto = 240, clave = 'mes', etiqueta, fmt = plata, cadaN = 1 }) {
+  const et = etiqueta || ((d) => mesCorto(d[clave]).split(' ')[0]);
   if (!datos?.length) return <p className="vacio">Todavía no hay números cargados.</p>;
   const W = 720, H = alto, pad = { t: 28, r: 8, b: 30, l: 8 };
+  if (datos.length > 14) { pad.r = 34; pad.l = 20; }
   const max = Math.max(...datos.map((d) => d[valor] || 0), ...(linea ? datos.map((d) => d[linea] || 0) : [0])) || 1;
   const n = datos.length, ancho = (W - pad.l - pad.r) / n, barra = Math.min(46, ancho * 0.62);
   const y = (v) => pad.t + (H - pad.t - pad.b) * (1 - v / max);
@@ -18,12 +20,12 @@ export function Barras({ datos, valor = 'facturacion', linea, alto = 240 }) {
         const x = pad.l + ancho * i + (ancho - barra) / 2, v = d[valor] || 0;
         const destacada = i === mejor || i === n - 1;
         return (
-          <g key={d.mes}>
-            <rect x={x} y={y(v)} width={barra} height={Math.max(2, H - pad.b - y(v))} rx="7" className={destacada ? 'b b-on' : 'b'}>
-              <title>{`${mesCorto(d.mes)}: ${plata(v)}${d.nota ? ` (${d.nota})` : ''}`}</title>
+          <g key={d[clave]}>
+            <rect x={x} y={y(v)} width={barra} height={Math.max(2, H - pad.b - y(v))} rx={Math.min(7, barra / 3)} className={destacada ? 'b b-on' : 'b'}>
+              <title>{`${et(d)}: ${fmt(v)}${linea ? ` · ${fmt(d[linea] || 0)}` : ''}${d.nota ? ` (${d.nota})` : ''}`}</title>
             </rect>
-            {destacada && <text x={x + barra / 2} y={y(v) - 8} className="etq">{plata(v)}</text>}
-            <text x={x + barra / 2} y={H - 9} className="eje">{mesCorto(d.mes).split(' ')[0]}</text>
+            {destacada && <text x={x + barra / 2} y={y(v) - 8} className="etq">{fmt(v)}</text>}
+            {i % cadaN === (n - 1) % cadaN && <text x={x + barra / 2} y={H - 9} className="eje">{et(d)}</text>}
           </g>
         );
       })}

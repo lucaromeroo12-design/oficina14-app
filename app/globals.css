@@ -151,3 +151,26 @@ details.menu button:hover{background:#f3f4f8}details.menu button.rojo{color:var(
 .cat-i:hover{border-color:var(--brand)}.cat-i small{color:var(--mut);font-size:12.5px;line-height:1.35}
 .instr{background:var(--brand2);border-radius:12px;padding:12px 14px;font-size:14px}.instr p{margin-top:4px}
 .conx{display:flex;gap:4px;flex-wrap:wrap}
+/* anuncios */
+.kpi small.up{color:var(--ok);display:block;margin-top:4px;font-weight:600}.kpi small.down{color:var(--bad);display:block;margin-top:4px;font-weight:600}
+.kpi.dest small.up{color:#5be3a6}.kpi.dest small.down{color:#ff9b9b}
+.analisis{margin-top:16px;background:#f7f7fb;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.analisis .tit{font:700 17px var(--f-t);margin-bottom:12px}
+.analisis ul{margin:6px 0 0;padding-left:18px;font-size:14.5px;display:grid;gap:6px}
+.ok-t{color:var(--ok)}.bad-t{color:var(--bad)}.br-t{color:var(--brand)}
+.seg{display:inline-flex;background:#eef0f6;border-radius:11px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:none;font:600 13px var(--f-b);padding:6px 10px;border-radius:8px;color:var(--mut);cursor:pointer}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.tabla.ads td:first-child{max-width:320px}
+.an-n{display:inline-block;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+@media(max-width:720px){.an-n{max-width:150px}}
+.link-p{background:#f3f4f8;border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow-x:auto}
+.link-p code{font:500 13px ui-monospace,monospace;white-space:nowrap}
+a.btn{text-decoration:none}
+/* panel cliente */
+.pc-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.pc-by{font-size:13px;color:var(--mut);display:flex;align-items:center;gap:8px}
+.pc-by span{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--brand);color:#fff;font:700 11px var(--f-t)}
+.kpi small.neu{color:var(--mut);display:block;margin-top:4px;font-weight:600}.kpi.dest small.neu{color:#b9bbd6}
+@media(max-width:720px){.tabla.ads .mo{display:none}.an-n{max-width:130px}}
+@media(max-width:720px){.an-n{max-width:96px}.tabla.ads td small{display:none}.tabla.ads .chip{padding:3px 8px;font-size:12px}}
