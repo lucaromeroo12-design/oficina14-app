@@ -1,0 +1,97 @@
+{
+  "actualizado": "2026-12-19T07:43:11-03:00",
+  "metricas": [
+    {
+      "mes": "2025-12",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-01",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-02",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-03",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-04",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-05",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-06",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-07",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-08",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-09",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-10",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-11",
+      "facturacion": 59990,
+      "ventas": 1,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2026-12",
+      "facturacion": 0,
+      "ventas": 0,
+      "fuente": "Shopify",
+      "nota": "parcial"
+    }
+  ],
+  "conexiones": {
+    "shopify": {
+      "estado": "activa",
+      "nota": "Ventas totales y pedidos por mes con ShopifyQL (ARS).",
+      "ultima": "2026-12-19T07:43:11-03:00"
+    },
+    "instagram": {
+      "estado": "error",
+      "nota": "Metricool no tiene ninguna red conectada para esta cuenta; no se pudieron leer seguidores ni alcance.",
+      "ultima": "2026-12-19T07:43:11-03:00"
+    }
+  },
+  "resumen": "Sin ventas en diciembre hasta hoy; la única venta de los últimos 13 meses fue en noviembre ($59.990)."
+}
