@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 const LINKS = [
   { href: '/', txt: 'Inicio', ico: '◎' },
   { href: '/clientes', txt: 'Clientes', ico: '◫' },
+  { href: '/redes', txt: 'Contenido', ico: '▶' },
   { href: '/auditoria', txt: 'Auditoría', ico: '↗' },
   { href: '/vivo', txt: 'Vivo', ico: '●' },
 ];

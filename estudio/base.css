@@ -1,0 +1,19 @@
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/Bricolage.ttf');font-weight:200 800}
+@font-face{font-family:'Instrument Sans';src:url('fonts/Instrument.ttf');font-weight:400 700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f3f4f8;--ink:#15162b;--brand:#4f3df5;--brand2:#e6e3ff;--line:#dcdfec;--mut:#5d6180;--ok:#12a36b;--bad:#d64545}
+body{width:1080px;height:1350px;background:var(--bg);color:var(--ink);font-family:'Instrument Sans',sans-serif;overflow:hidden;position:relative}
+.s{position:absolute;inset:0;padding:96px 88px 110px;display:flex;flex-direction:column}
+h1,h2{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.035em;line-height:.98}
+h1{font-size:104px;font-weight:800}h2{font-size:78px;font-weight:800}
+.tag{display:inline-flex;align-self:flex-start;gap:10px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:99px;padding:12px 22px;font:700 26px 'Instrument Sans';color:var(--brand)}
+.foot{position:absolute;left:88px;right:88px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font:600 24px 'Instrument Sans';color:var(--mut)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);font:700 26px 'Bricolage Grotesque'}
+.logo b{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:var(--brand);color:#fff;font-size:20px}
+.p{font-size:38px;line-height:1.32;color:#2b2d47}
+.big{font:800 190px 'Bricolage Grotesque';letter-spacing:-.05em;line-height:.9;color:var(--brand)}
+.card{background:#fff;border:2px solid var(--line);border-radius:36px;padding:44px}
+.dark{background:var(--ink);color:#fff}.dark .p{color:#cfd1e8}.dark .foot{color:#9ea1c4}.dark .logo{color:#fff}
+em{font-style:normal;color:var(--brand)}
+.dark em{color:#a99cff}
+.num{font-variant-numeric:tabular-nums}

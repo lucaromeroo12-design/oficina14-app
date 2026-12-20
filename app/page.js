@@ -3,13 +3,15 @@ import { todos } from '@/lib/store';
 import { decidir } from '@/lib/acciones';
 import { Barras } from '@/components/Graficos';
 import { plata, fecha, resumenMetricas } from '@/lib/formato';
-import { propuestasSync, clienteCompleto } from '@/lib/sync';
+import { propuestasSync, clienteCompleto, contenidoRepo } from '@/lib/sync';
 
 export const dynamic = 'force-dynamic';
 
 export default async function Inicio() {
   const [clientesBase, propuestasApp, bitacora, vivos, nuevas] = await Promise.all([todos('clientes'), todos('propuestas'), todos('bitacora'), todos('vivos'), propuestasSync()]);
   const clientes = await Promise.all(clientesBase.map(clienteCompleto));
+  const [repoC, decC] = await Promise.all([contenidoRepo(), todos('contenido')]);
+  const contPend = repoC.filter((p) => !decC.find((d) => d.id === p.id && d.estado !== 'pendiente')).length;
   // Las propuestas que trae el comité se suman; si ya se decidieron en la app, manda la app.
   const decididas = new Map(propuestasApp.map((p) => [p.id, p]));
   const propuestas = [...propuestasApp, ...nuevas.filter((p) => !decididas.has(p.id)).map((p) => ({ estado: 'pendiente', ...p }))];
@@ -30,6 +32,7 @@ export default async function Inicio() {
         <div>
           <h1>{saludo}, Luca</h1>
           <p className="mut">{pendientes.length ? `Tenés ${pendientes.length} ${pendientes.length === 1 ? 'propuesta' : 'propuestas'} para decidir. Te lleva 1 minuto.` : 'No hay nada esperando tu OK. 🙌'}</p>
+          {contPend > 0 && <p style={{ marginTop: 8 }}><Link href="/redes" className="lnk">▶ {contPend} {contPend === 1 ? 'pieza de contenido espera' : 'piezas de contenido esperan'} tu OK →</Link></p>}
         </div>
       </div>
 

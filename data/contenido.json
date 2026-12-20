@@ -1,0 +1,56 @@
+[
+ {
+  "id": "2026-12-20-teaser-vivo",
+  "tipo": "reel",
+  "titulo": "Reel: anuncio del vivo del martes",
+  "objetivo": "vivo",
+  "publicarEl": "2026-12-20T19:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-20/o14_vivo_teaser.mp4"
+  ],
+  "portada": "/contenido/2026-12-20/teaser_portada.jpg",
+  "caption": "Una de mis marcas vendió $534 millones desde abril. En junio, $181,5 M en un solo mes. Después se cayó 84%.\n\nEl martes 22 a las 20 h, en vivo, te muestro qué cambiamos con números reales. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #inteligenciaartificial",
+  "notas": "15 s, animación propia con los números de Escalafy y música original. Sin IA generativa.",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-20T11:00:00-03:00"
+ },
+ {
+  "id": "2026-12-20-historias-vivo",
+  "tipo": "historias",
+  "titulo": "3 historias: aviso del vivo",
+  "objetivo": "vivo",
+  "publicarEl": "2026-12-20T13:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-20/h1.jpg",
+   "/contenido/2026-12-20/h2.jpg",
+   "/contenido/2026-12-20/h3.jpg"
+  ],
+  "caption": "",
+  "notas": "A la primera conviene sumarle el sticker de recordatorio de vivo desde el celular: por la API no se puede. Si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker.",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-20T11:00:00-03:00",
+  "noPublicar": [
+   "/contenido/2026-12-20/h1.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-20-carrusel-caso-cw",
+  "tipo": "carrusel",
+  "titulo": "Carrusel: el caso Club Whisky con números reales",
+  "objetivo": "auditoria",
+  "publicarEl": "2026-12-21T12:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-20/s1.jpg",
+   "/contenido/2026-12-20/s2.jpg",
+   "/contenido/2026-12-20/s3.jpg",
+   "/contenido/2026-12-20/s4.jpg",
+   "/contenido/2026-12-20/s5.jpg",
+   "/contenido/2026-12-20/s6.jpg",
+   "/contenido/2026-12-20/s7.jpg"
+  ],
+  "caption": "Una de mis marcas, Club Whisky, vendió $534,2 millones desde abril. Te muestro el gráfico completo: el pico de junio, la caída y lo que cambiamos.\n\nTodos los números salen de Escalafy (tienda propia y Mercado Libre).\n\n¿Querés que mire tu cuenta? Tomamos 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para cuando armes tu próxima fecha fuerte.\n\n#emprendedoresargentinos #ecommerce #mercadolibre #publicidadenmeta #tiendanube",
+  "notas": "7 placas 1080x1350 con la identidad nueva de Oficina 14 (la del sitio).",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-20T11:00:00-03:00"
+ }
+]
