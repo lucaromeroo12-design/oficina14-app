@@ -24,14 +24,14 @@ Nada de vender el producto para hacerlo uno mismo en estas piezas.
 | --- | --- | --- |
 | Lunes | Carrusel guardable (caso real, guía o error común en anuncios) | Auditoría |
 | Martes | Historias de cuenta regresiva (12 h) + reel recordatorio del vivo (18 h) | Vivo |
-| Miércoles | Clips del vivo grabado (si Luca dejó el video en ~/Desktop/Oficina14/crudos) o reel con cara | Auditoría |
+| Miércoles | Clips del vivo grabado (si Luca dejó el video en ~/Documents/Oficina14/crudos) o reel con cara | Auditoría |
 | Jueves | Carrusel "qué miro en una auditoría" / errores de anuncios | Auditoría |
 | Viernes | Reel con la cara de Luca (crudos) o reel animado con un dato real | Auditoría |
 | Sábado | Historias con pregunta / caja de preguntas para el vivo | Vivo |
 | Domingo | Reel o carrusel que anuncia el vivo del martes | Vivo |
 
 ## Videos con la cara de Luca
-Luca graba ~10 minutos por semana y deja los archivos en ~/Desktop/Oficina14/crudos de su Mac. La edición: cortar silencios y muletillas, punch-ins, subtítulos grandes palabra por palabra (corregidos contra lo que dijo), placas y gráficos con la identidad, B-roll generado con Magnific o Higgsfield solo si suma y hay créditos, música por debajo, -14 LUFS. 20 a 40 s. Skill motor-video-ecommerce.
+Luca graba ~10 minutos por semana y deja los archivos en ~/Documents/Oficina14/crudos de su Mac. La edición: cortar silencios y muletillas, punch-ins, subtítulos grandes palabra por palabra (corregidos contra lo que dijo), placas y gráficos con la identidad, B-roll generado con Magnific o Higgsfield solo si suma y hay créditos, música por debajo, -14 LUFS. 20 a 40 s. Skill motor-video-ecommerce.
 
 ## Presupuesto de generación
 Hasta US$150 por mes entre Magnific, Higgsfield y ElevenLabs. Antes de generar, mirá el saldo y el costo; una pieza no pasa de US$8. Anotá lo gastado en la pieza (campo "costo").
