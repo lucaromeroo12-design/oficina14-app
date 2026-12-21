@@ -52,5 +52,80 @@
   "notas": "7 placas 1080x1350 con la identidad nueva de Oficina 14 (la del sitio).",
   "autor": "Estudio de contenido",
   "creado": "2026-12-20T11:00:00-03:00"
+ },
+ {
+  "id": "2026-12-21-carrusel-calendario-v2",
+  "reemplazaA": "2026-12-20-carrusel-caso-cw",
+  "tipo": "carrusel",
+  "titulo": "Carrusel: no es cuánto invertís, es cuándo (calendario de inversión)",
+  "objetivo": "auditoria",
+  "publicarEl": "2026-12-21T12:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-21/carrusel_v2_s1.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s2.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s3.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s4.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s5.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s6.jpg",
+   "/contenido/2026-12-21/carrusel_v2_s7.jpg"
+  ],
+  "caption": "En una de mis marcas, el mismo $1 en anuncios devolvió $7,4 en junio (Día del Padre) y $3,4 en julio.\n\nNo cambió el anuncio. Cambió la fecha.\n\nTe dejo cómo armo el calendario de inversión: qué fechas mueven a tu cliente, cuándo subir el presupuesto y cuándo volver a bajarlo.\n\nNúmeros reales: Escalafy (tienda + Mercado Libre) y Meta Ads.\n\n¿Sabés cuáles son las fechas de tu marca? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para armar tu calendario 2027.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+  "notas": "Rehecho con tu comentario: sin nombre de la marca, sin decir que cayó; todo el enfoque es saber cuándo invertir más según la fecha y el negocio. Ganchos probados: (1) «No es cuánto invertís. Es cuándo.» ✔ elegido, con $7,4 vs $3,4 en la portada; (2) «Una semana de diciembre vendió 2,4 veces más que la anterior»; (3) «¿Sabés en qué fechas tu marca tiene que invertir más?». Estructura adaptada de los carruseles de «calendario de fechas clave» que circulan en ecommerce (gancho con número → gráfico → 3 lecciones → checklist guardable → CTA), sin copiar contenido. Datos: retorno = facturación del mes / inversión en anuncios (Escalafy, abr–dic, dic parcial al 21); diciembre semana 1–7 vs 8–14 de Meta Ads (US$1.702→2.408, +41%; 80→194 ventas; costo por venta US$21,28→12,41, −42%). Mantengo el horario original (hoy 12:00); si lo aprobás más tarde, se publica en el próximo turno de la tarea de publicación.",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-21T09:35:00-03:00",
+  "costo": 0
+ },
+ {
+  "id": "2026-12-21-teaser-vivo-v2",
+  "reemplazaA": "2026-12-20-teaser-vivo",
+  "tipo": "reel",
+  "titulo": "Reel: el mismo $1 rinde distinto según la fecha (anuncio del vivo)",
+  "objetivo": "vivo",
+  "publicarEl": "2026-12-21T19:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-21/o14_vivo_teaser_v2.mp4"
+  ],
+  "portada": "/contenido/2026-12-21/teaser_v2_portada.jpg",
+  "caption": "El mismo $1 en anuncios devolvió $7,4 en junio y $3,4 en julio. La diferencia no fue el anuncio: fue la fecha.\n\nMañana martes 22 a las 20 h, en vivo, te muestro cómo armar el calendario de inversión de tu marca: qué fechas mueven a tu cliente, cuándo subir, cuánto y cuándo frenar. Con números reales de una de mis marcas.\n\nY audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+  "notas": "Rehecho con tu comentario: sin «cayó» ni nombre de marca; el eje es saber en qué fechas explotar la marca y cuándo invertir más. 19,5 s, 6 escenas (cambio cada ~3 s), animación propia con datos de Escalafy (retorno por mes) y Meta Ads (diciembre 1–7 vs 8–14), música original hecha por código, −14 LUFS. Sin IA generativa. Lo programé para hoy 19:00 (víspera del vivo) porque el horario original ya pasó.",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-21T09:35:00-03:00",
+  "costo": 0
+ },
+ {
+  "id": "2026-12-22-historias-vivo-hoy",
+  "tipo": "historias",
+  "titulo": "3 historias: hoy 20 h en vivo (cuenta regresiva)",
+  "objetivo": "vivo",
+  "publicarEl": "2026-12-22T12:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-21/vivo_hoy_h1.jpg",
+   "/contenido/2026-12-21/vivo_hoy_h2.jpg",
+   "/contenido/2026-12-21/vivo_hoy_h3.jpg"
+  ],
+  "caption": "",
+  "notas": "La 1 deja aire abajo para el sticker de cuenta regresiva / recordatorio del vivo, que solo se puede poner desde el celular: si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker. Ganchos: (1) «¿En qué fechas tu marca tiene que invertir más?» ✔; (2) «Hoy te muestro el calendario de inversión de una de mis marcas»; (3) «Cuándo subir, cuánto y cuándo frenar».",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-21T09:35:00-03:00",
+  "costo": 0,
+  "noPublicar": [
+   "/contenido/2026-12-21/vivo_hoy_h1.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-22-reel-vivo-hoy",
+  "tipo": "reel",
+  "titulo": "Reel: hoy 20 h en vivo, cuándo subir, cuánto y cuándo frenar",
+  "objetivo": "vivo",
+  "publicarEl": "2026-12-22T18:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-21/o14_vivo_hoy.mp4"
+  ],
+  "portada": "/contenido/2026-12-21/vivo_hoy_portada.jpg",
+  "caption": "Hoy a las 20 h, en vivo.\n\n¿En qué fechas tu marca tiene que invertir más? Te muestro el calendario de inversión de una de mis marcas, con números reales: cuándo subir, cuánto y cuándo frenar.\n\nY audito una cuenta en vivo. Puede ser la tuya: mandame QUIERO por mensaje directo.\n\nActivá el recordatorio para no perdértelo.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+  "notas": "15,5 s, 5 escenas (cambio cada ~3 s), gráfico real de retorno por mes (Escalafy, may–dic), música original por código, −14 LUFS. Sin IA generativa. Ganchos: (1) «HOY · 20 h» ✔ (recordatorio directo, 2 horas antes); (2) «¿En qué fechas tu marca tiene que invertir más?»; (3) «En 2 horas te muestro el calendario de una de mis marcas».",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-21T09:35:00-03:00",
+  "costo": 0
  }
 ]
