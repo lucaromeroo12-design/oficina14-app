@@ -7,7 +7,7 @@
   },
   "2026-12-20-historias-vivo": {
     "estado": "publicado",
-    "comentario": "",
+    "comentario": null,
     "permalink": "https://www.instagram.com/stories/oficina14.ia/4056419849732296045",
     "publicadoEn": "2026-12-20T16:09:53.918Z"
   },
@@ -18,25 +18,25 @@
     "publicadoEn": null
   },
   "2026-12-21-carrusel-calendario-v2": {
-    "estado": "pendiente",
+    "estado": "publicado",
     "comentario": null,
-    "permalink": null,
-    "publicadoEn": null
+    "permalink": "https://www.instagram.com/p/DhOBT23IyZl/",
+    "publicadoEn": "2026-12-21T17:31:37Z"
   },
   "2026-12-21-teaser-vivo-v2": {
-    "estado": "pendiente",
+    "estado": "aprobado",
     "comentario": null,
     "permalink": null,
     "publicadoEn": null
   },
   "2026-12-22-historias-vivo-hoy": {
-    "estado": "pendiente",
+    "estado": "aprobado",
     "comentario": null,
     "permalink": null,
     "publicadoEn": null
   },
   "2026-12-22-reel-vivo-hoy": {
-    "estado": "pendiente",
+    "estado": "aprobado",
     "comentario": null,
     "permalink": null,
     "publicadoEn": null
