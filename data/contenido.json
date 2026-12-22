@@ -1,147 +1,179 @@
 [
- {
-  "id": "2026-12-20-teaser-vivo",
-  "tipo": "reel",
-  "titulo": "Reel: anuncio del vivo del martes",
-  "objetivo": "vivo",
-  "publicarEl": "2026-12-20T19:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-20/o14_vivo_teaser.mp4"
-  ],
-  "portada": "/contenido/2026-12-20/teaser_portada.jpg",
-  "caption": "Una de mis marcas vendió $534 millones desde abril. En junio, $181,5 M en un solo mes. Después se cayó 84%.\n\nEl martes 22 a las 20 h, en vivo, te muestro qué cambiamos con números reales. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #inteligenciaartificial",
-  "notas": "15 s, animación propia con los números de Escalafy y música original. Sin IA generativa.",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-20T11:00:00-03:00"
- },
- {
-  "id": "2026-12-20-historias-vivo",
-  "tipo": "historias",
-  "titulo": "3 historias: aviso del vivo",
-  "objetivo": "vivo",
-  "publicarEl": "2026-12-20T13:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-20/h1.jpg",
-   "/contenido/2026-12-20/h2.jpg",
-   "/contenido/2026-12-20/h3.jpg"
-  ],
-  "caption": "",
-  "notas": "A la primera conviene sumarle el sticker de recordatorio de vivo desde el celular: por la API no se puede. Si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker.",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-20T11:00:00-03:00",
-  "noPublicar": [
-   "/contenido/2026-12-20/h1.jpg"
-  ]
- },
- {
-  "id": "2026-12-20-carrusel-caso-cw",
-  "tipo": "carrusel",
-  "titulo": "Carrusel: el caso Club Whisky con números reales",
-  "objetivo": "auditoria",
-  "publicarEl": "2026-12-21T12:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-20/s1.jpg",
-   "/contenido/2026-12-20/s2.jpg",
-   "/contenido/2026-12-20/s3.jpg",
-   "/contenido/2026-12-20/s4.jpg",
-   "/contenido/2026-12-20/s5.jpg",
-   "/contenido/2026-12-20/s6.jpg",
-   "/contenido/2026-12-20/s7.jpg"
-  ],
-  "caption": "Una de mis marcas, Club Whisky, vendió $534,2 millones desde abril. Te muestro el gráfico completo: el pico de junio, la caída y lo que cambiamos.\n\nTodos los números salen de Escalafy (tienda propia y Mercado Libre).\n\n¿Querés que mire tu cuenta? Tomamos 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para cuando armes tu próxima fecha fuerte.\n\n#emprendedoresargentinos #ecommerce #mercadolibre #publicidadenmeta #tiendanube",
-  "notas": "7 placas 1080x1350 con la identidad nueva de Oficina 14 (la del sitio).",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-20T11:00:00-03:00"
- },
- {
-  "id": "2026-12-21-carrusel-calendario-v2",
-  "reemplazaA": "2026-12-20-carrusel-caso-cw",
-  "tipo": "carrusel",
-  "titulo": "Carrusel: no es cuánto invertís, es cuándo (calendario de inversión)",
-  "objetivo": "auditoria",
-  "publicarEl": "2026-12-21T12:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-21/carrusel_v2_s1.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s2.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s3.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s4.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s5.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s6.jpg",
-   "/contenido/2026-12-21/carrusel_v2_s7.jpg"
-  ],
-  "caption": "En una de mis marcas, el mismo $1 en anuncios devolvió $7,4 en junio (Día del Padre) y $3,4 en julio.\n\nNo cambió el anuncio. Cambió la fecha.\n\nTe dejo cómo armo el calendario de inversión: qué fechas mueven a tu cliente, cuándo subir el presupuesto y cuándo volver a bajarlo.\n\nNúmeros reales: Escalafy (tienda + Mercado Libre) y Meta Ads.\n\n¿Sabés cuáles son las fechas de tu marca? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para armar tu calendario 2027.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
-  "notas": "Rehecho con tu comentario: sin nombre de la marca, sin decir que cayó; todo el enfoque es saber cuándo invertir más según la fecha y el negocio. Ganchos probados: (1) «No es cuánto invertís. Es cuándo.» ✔ elegido, con $7,4 vs $3,4 en la portada; (2) «Una semana de diciembre vendió 2,4 veces más que la anterior»; (3) «¿Sabés en qué fechas tu marca tiene que invertir más?». Estructura adaptada de los carruseles de «calendario de fechas clave» que circulan en ecommerce (gancho con número → gráfico → 3 lecciones → checklist guardable → CTA), sin copiar contenido. Datos: retorno = facturación del mes / inversión en anuncios (Escalafy, abr–dic, dic parcial al 21); diciembre semana 1–7 vs 8–14 de Meta Ads (US$1.702→2.408, +41%; 80→194 ventas; costo por venta US$21,28→12,41, −42%). Mantengo el horario original (hoy 12:00); si lo aprobás más tarde, se publica en el próximo turno de la tarea de publicación.",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-21T09:35:00-03:00",
-  "costo": 0
- },
- {
-  "id": "2026-12-21-teaser-vivo-v2",
-  "reemplazaA": "2026-12-20-teaser-vivo",
-  "tipo": "reel",
-  "titulo": "Reel: el mismo $1 rinde distinto según la fecha (anuncio del vivo)",
-  "objetivo": "vivo",
-  "publicarEl": "2026-12-21T19:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-21/o14_vivo_teaser_v2.mp4"
-  ],
-  "portada": "/contenido/2026-12-21/teaser_v2_portada.jpg",
-  "caption": "El mismo $1 en anuncios devolvió $7,4 en junio y $3,4 en julio. La diferencia no fue el anuncio: fue la fecha.\n\nMañana martes 22 a las 20 h, en vivo, te muestro cómo armar el calendario de inversión de tu marca: qué fechas mueven a tu cliente, cuándo subir, cuánto y cuándo frenar. Con números reales de una de mis marcas.\n\nY audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
-  "notas": "Rehecho con tu comentario: sin «cayó» ni nombre de marca; el eje es saber en qué fechas explotar la marca y cuándo invertir más. 19,5 s, 6 escenas (cambio cada ~3 s), animación propia con datos de Escalafy (retorno por mes) y Meta Ads (diciembre 1–7 vs 8–14), música original hecha por código, −14 LUFS. Sin IA generativa. Lo programé para hoy 19:00 (víspera del vivo) porque el horario original ya pasó.",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-21T09:35:00-03:00",
-  "costo": 0
- },
- {
-  "id": "2026-12-22-historias-vivo-hoy",
-  "tipo": "historias",
-  "titulo": "3 historias: hoy 20 h en vivo (cuenta regresiva)",
-  "objetivo": "vivo",
-  "publicarEl": "2026-12-22T12:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-21/vivo_hoy_h1.jpg",
-   "/contenido/2026-12-21/vivo_hoy_h2.jpg",
-   "/contenido/2026-12-21/vivo_hoy_h3.jpg"
-  ],
-  "caption": "",
-  "notas": "La 1 deja aire abajo para el sticker de cuenta regresiva / recordatorio del vivo, que solo se puede poner desde el celular: si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker. Ganchos: (1) «¿En qué fechas tu marca tiene que invertir más?» ✔; (2) «Hoy te muestro el calendario de inversión de una de mis marcas»; (3) «Cuándo subir, cuánto y cuándo frenar».",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-21T09:35:00-03:00",
-  "costo": 0,
-  "noPublicar": [
-   "/contenido/2026-12-21/vivo_hoy_h1.jpg"
-  ]
- },
- {
-  "id": "2026-12-22-reel-vivo-hoy",
-  "tipo": "reel",
-  "titulo": "Reel: hoy 20 h en vivo, cuándo subir, cuánto y cuándo frenar",
-  "objetivo": "vivo",
-  "publicarEl": "2026-12-22T18:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-21/o14_vivo_hoy.mp4"
-  ],
-  "portada": "/contenido/2026-12-21/vivo_hoy_portada.jpg",
-  "caption": "Hoy a las 20 h, en vivo.\n\n¿En qué fechas tu marca tiene que invertir más? Te muestro el calendario de inversión de una de mis marcas, con números reales: cuándo subir, cuánto y cuándo frenar.\n\nY audito una cuenta en vivo. Puede ser la tuya: mandame QUIERO por mensaje directo.\n\nActivá el recordatorio para no perdértelo.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
-  "notas": "15,5 s, 5 escenas (cambio cada ~3 s), gráfico real de retorno por mes (Escalafy, may–dic), música original por código, −14 LUFS. Sin IA generativa. Ganchos: (1) «HOY · 20 h» ✔ (recordatorio directo, 2 horas antes); (2) «¿En qué fechas tu marca tiene que invertir más?»; (3) «En 2 horas te muestro el calendario de una de mis marcas».",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-21T09:35:00-03:00",
-  "costo": 0
- },
- {
-  "id": "2026-12-23-reel-auditoria-68-anuncios",
-  "tipo": "reel",
-  "titulo": "Reel: 68 anuncios, 5 hicieron 6 de cada 10 ventas (lo primero que miro en una auditoría)",
-  "objetivo": "auditoria",
-  "publicarEl": "2026-12-23T19:00:00-03:00",
-  "archivos": [
-   "/contenido/2026-12-23/o14_reel_auditoria_68.mp4"
-  ],
-  "portada": "/contenido/2026-12-23/reel_auditoria_68_portada.jpg",
-  "caption": "De 68 anuncios, 5 hicieron 6 de cada 10 ventas.\n\nEs lo primero que miro cuando audito una cuenta: dónde están las ventas y dónde se va la plata. En una semana de una de mis marcas, 30 anuncios no vendieron nada y se llevaron el 15% del presupuesto.\n\nPero no se apagan todos. La regla: si un anuncio ya gastó más de lo que te cuesta una venta y no vendió, afuera. Si gastó menos, todavía está juntando datos. Y la plata que liberás va a los que ya venden.\n\nNúmeros reales de Meta Ads (15 al 21/12).\n\n¿Querés que mire la tuya? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce",
-  "notas": "Miércoles sin crudos del vivo (esta tarea corre en la nube y no ve tu Mac), así que va un reel animado con dato real en lugar de clips. Si dejás el video del vivo, lo edito para el jueves o el viernes. Ganchos: (1) «68 anuncios. 5 hicieron 6 de cada 10 ventas.» ✔ elegido: número y resultado en el cuadro 0, positivo, sin nombre de marca ni «cayó»; (2) «US$450 en una semana en anuncios que no vendieron nada»; (3) «Lo primero que miro cuando audito tu cuenta». Estructura adaptada de las guías de reels 2026 (gancho en menos de 3 s, cambio cada 2-3 s, número concreto en el desarrollo, un solo CTA en pantalla al final; luzzidigital.com) y del estudio de Metricool 2026 (menos hashtags rinde más: dejé 3). Datos: Meta Ads de una de mis marcas, 15 al 21/12, los 68 anuncios con US$5 o más de gasto (data/sync, 22/12): US$2.962 y 163 compras; los 5 mejores suman 99 compras (60,7%); 30 sin compras gastaron US$450,15 (15,2%); costo promedio por venta US$18,17; de esos 30, 16 gastaron menos de eso (US$132,91) y 14 más (US$317,24), 12 de los cuales ya estaban pausados. 22 s, 7 escenas (cambio cada ~3 s), animación propia, música original hecha por código, −14 LUFS (medido −13,7). Sin IA generativa.",
-  "autor": "Estudio de contenido",
-  "creado": "2026-12-22T09:23:00-03:00",
-  "costo": 0
- }
+  {
+    "id": "2026-12-20-teaser-vivo",
+    "tipo": "reel",
+    "titulo": "Reel: anuncio del vivo del martes",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-20T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-20/o14_vivo_teaser.mp4"
+    ],
+    "portada": "/contenido/2026-12-20/teaser_portada.jpg",
+    "caption": "Una de mis marcas vendió $534 millones desde abril. En junio, $181,5 M en un solo mes. Después se cayó 84%.\n\nEl martes 22 a las 20 h, en vivo, te muestro qué cambiamos con números reales. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #inteligenciaartificial",
+    "notas": "15 s, animación propia con los números de Escalafy y música original. Sin IA generativa.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-20T11:00:00-03:00"
+  },
+  {
+    "id": "2026-12-20-historias-vivo",
+    "tipo": "historias",
+    "titulo": "3 historias: aviso del vivo",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-20T13:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-20/h1.jpg",
+      "/contenido/2026-12-20/h2.jpg",
+      "/contenido/2026-12-20/h3.jpg"
+    ],
+    "caption": "",
+    "notas": "A la primera conviene sumarle el sticker de recordatorio de vivo desde el celular: por la API no se puede. Si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-20T11:00:00-03:00",
+    "noPublicar": [
+      "/contenido/2026-12-20/h1.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-20-carrusel-caso-cw",
+    "tipo": "carrusel",
+    "titulo": "Carrusel: el caso Club Whisky con números reales",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-21T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-20/s1.jpg",
+      "/contenido/2026-12-20/s2.jpg",
+      "/contenido/2026-12-20/s3.jpg",
+      "/contenido/2026-12-20/s4.jpg",
+      "/contenido/2026-12-20/s5.jpg",
+      "/contenido/2026-12-20/s6.jpg",
+      "/contenido/2026-12-20/s7.jpg"
+    ],
+    "caption": "Una de mis marcas, Club Whisky, vendió $534,2 millones desde abril. Te muestro el gráfico completo: el pico de junio, la caída y lo que cambiamos.\n\nTodos los números salen de Escalafy (tienda propia y Mercado Libre).\n\n¿Querés que mire tu cuenta? Tomamos 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para cuando armes tu próxima fecha fuerte.\n\n#emprendedoresargentinos #ecommerce #mercadolibre #publicidadenmeta #tiendanube",
+    "notas": "7 placas 1080x1350 con la identidad nueva de Oficina 14 (la del sitio).",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-20T11:00:00-03:00"
+  },
+  {
+    "id": "2026-12-21-carrusel-calendario-v2",
+    "reemplazaA": "2026-12-20-carrusel-caso-cw",
+    "tipo": "carrusel",
+    "titulo": "Carrusel: no es cuánto invertís, es cuándo (calendario de inversión)",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-21T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-21/carrusel_v2_s1.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s2.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s3.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s4.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s5.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s6.jpg",
+      "/contenido/2026-12-21/carrusel_v2_s7.jpg"
+    ],
+    "caption": "En una de mis marcas, el mismo $1 en anuncios devolvió $7,4 en junio (Día del Padre) y $3,4 en julio.\n\nNo cambió el anuncio. Cambió la fecha.\n\nTe dejo cómo armo el calendario de inversión: qué fechas mueven a tu cliente, cuándo subir el presupuesto y cuándo volver a bajarlo.\n\nNúmeros reales: Escalafy (tienda + Mercado Libre) y Meta Ads.\n\n¿Sabés cuáles son las fechas de tu marca? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\nGuardalo para armar tu calendario 2027.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+    "notas": "Rehecho con tu comentario: sin nombre de la marca, sin decir que cayó; todo el enfoque es saber cuándo invertir más según la fecha y el negocio. Ganchos probados: (1) «No es cuánto invertís. Es cuándo.» ✔ elegido, con $7,4 vs $3,4 en la portada; (2) «Una semana de diciembre vendió 2,4 veces más que la anterior»; (3) «¿Sabés en qué fechas tu marca tiene que invertir más?». Estructura adaptada de los carruseles de «calendario de fechas clave» que circulan en ecommerce (gancho con número → gráfico → 3 lecciones → checklist guardable → CTA), sin copiar contenido. Datos: retorno = facturación del mes / inversión en anuncios (Escalafy, abr–dic, dic parcial al 21); diciembre semana 1–7 vs 8–14 de Meta Ads (US$1.702→2.408, +41%; 80→194 ventas; costo por venta US$21,28→12,41, −42%). Mantengo el horario original (hoy 12:00); si lo aprobás más tarde, se publica en el próximo turno de la tarea de publicación.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-21T09:35:00-03:00",
+    "costo": 0
+  },
+  {
+    "id": "2026-12-21-teaser-vivo-v2",
+    "reemplazaA": "2026-12-20-teaser-vivo",
+    "tipo": "reel",
+    "titulo": "Reel: el mismo $1 rinde distinto según la fecha (anuncio del vivo)",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-21T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-21/o14_vivo_teaser_v2.mp4"
+    ],
+    "portada": "/contenido/2026-12-21/teaser_v2_portada.jpg",
+    "caption": "El mismo $1 en anuncios devolvió $7,4 en junio y $3,4 en julio. La diferencia no fue el anuncio: fue la fecha.\n\nMañana martes 22 a las 20 h, en vivo, te muestro cómo armar el calendario de inversión de tu marca: qué fechas mueven a tu cliente, cuándo subir, cuánto y cuándo frenar. Con números reales de una de mis marcas.\n\nY audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+    "notas": "Rehecho con tu comentario: sin «cayó» ni nombre de marca; el eje es saber en qué fechas explotar la marca y cuándo invertir más. 19,5 s, 6 escenas (cambio cada ~3 s), animación propia con datos de Escalafy (retorno por mes) y Meta Ads (diciembre 1–7 vs 8–14), música original hecha por código, −14 LUFS. Sin IA generativa. Lo programé para hoy 19:00 (víspera del vivo) porque el horario original ya pasó.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-21T09:35:00-03:00",
+    "costo": 0
+  },
+  {
+    "id": "2026-12-22-historias-vivo-hoy",
+    "tipo": "historias",
+    "titulo": "3 historias: hoy 20 h en vivo (cuenta regresiva)",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-22T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-21/vivo_hoy_h1.jpg",
+      "/contenido/2026-12-21/vivo_hoy_h2.jpg",
+      "/contenido/2026-12-21/vivo_hoy_h3.jpg"
+    ],
+    "caption": "",
+    "notas": "La 1 deja aire abajo para el sticker de cuenta regresiva / recordatorio del vivo, que solo se puede poner desde el celular: si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker. Ganchos: (1) «¿En qué fechas tu marca tiene que invertir más?» ✔; (2) «Hoy te muestro el calendario de inversión de una de mis marcas»; (3) «Cuándo subir, cuánto y cuándo frenar».",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-21T09:35:00-03:00",
+    "costo": 0,
+    "noPublicar": [
+      "/contenido/2026-12-21/vivo_hoy_h1.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-22-reel-vivo-hoy",
+    "tipo": "reel",
+    "titulo": "Reel: hoy 20 h en vivo, cuándo subir, cuánto y cuándo frenar",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-22T18:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-21/o14_vivo_hoy.mp4"
+    ],
+    "portada": "/contenido/2026-12-21/vivo_hoy_portada.jpg",
+    "caption": "Hoy a las 20 h, en vivo.\n\n¿En qué fechas tu marca tiene que invertir más? Te muestro el calendario de inversión de una de mis marcas, con números reales: cuándo subir, cuánto y cuándo frenar.\n\nY audito una cuenta en vivo. Puede ser la tuya: mandame QUIERO por mensaje directo.\n\nActivá el recordatorio para no perdértelo.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+    "notas": "15,5 s, 5 escenas (cambio cada ~3 s), gráfico real de retorno por mes (Escalafy, may–dic), música original por código, −14 LUFS. Sin IA generativa. Ganchos: (1) «HOY · 20 h» ✔ (recordatorio directo, 2 horas antes); (2) «¿En qué fechas tu marca tiene que invertir más?»; (3) «En 2 horas te muestro el calendario de una de mis marcas».",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-21T09:35:00-03:00",
+    "costo": 0
+  },
+  {
+    "id": "2026-12-23-reel-auditoria-68-anuncios",
+    "tipo": "reel",
+    "titulo": "Reel: 68 anuncios, 5 hicieron 6 de cada 10 ventas (lo primero que miro en una auditoría)",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-23T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-23/o14_reel_auditoria_68.mp4"
+    ],
+    "portada": "/contenido/2026-12-23/reel_auditoria_68_portada.jpg",
+    "caption": "De 68 anuncios, 5 hicieron 6 de cada 10 ventas.\n\nEs lo primero que miro cuando audito una cuenta: dónde están las ventas y dónde se va la plata. En una semana de una de mis marcas, 30 anuncios no vendieron nada y se llevaron el 15% del presupuesto.\n\nPero no se apagan todos. La regla: si un anuncio ya gastó más de lo que te cuesta una venta y no vendió, afuera. Si gastó menos, todavía está juntando datos. Y la plata que liberás va a los que ya venden.\n\nNúmeros reales de Meta Ads (15 al 21/12).\n\n¿Querés que mire la tuya? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce",
+    "notas": "Miércoles sin crudos del vivo (esta tarea corre en la nube y no ve tu Mac), así que va un reel animado con dato real en lugar de clips. Si dejás el video del vivo, lo edito para el jueves o el viernes. Ganchos: (1) «68 anuncios. 5 hicieron 6 de cada 10 ventas.» ✔ elegido: número y resultado en el cuadro 0, positivo, sin nombre de marca ni «cayó»; (2) «US$450 en una semana en anuncios que no vendieron nada»; (3) «Lo primero que miro cuando audito tu cuenta». Estructura adaptada de las guías de reels 2026 (gancho en menos de 3 s, cambio cada 2-3 s, número concreto en el desarrollo, un solo CTA en pantalla al final; luzzidigital.com) y del estudio de Metricool 2026 (menos hashtags rinde más: dejé 3). Datos: Meta Ads de una de mis marcas, 15 al 21/12, los 68 anuncios con US$5 o más de gasto (data/sync, 22/12): US$2.962 y 163 compras; los 5 mejores suman 99 compras (60,7%); 30 sin compras gastaron US$450,15 (15,2%); costo promedio por venta US$18,17; de esos 30, 16 gastaron menos de eso (US$132,91) y 14 más (US$317,24), 12 de los cuales ya estaban pausados. 22 s, 7 escenas (cambio cada ~3 s), animación propia, música original hecha por código, −14 LUFS (medido −13,7). Sin IA generativa.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-22T09:23:00-03:00",
+    "costo": 0
+  },
+  {
+    "id": "2026-12-22-luca-equipo-ia",
+    "tipo": "reel",
+    "titulo": "Reel con tu cara: lo que hace mi equipo de IA cada mañana",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-24T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-22/luca_equipo_ia.mp4"
+    ],
+    "portada": "/contenido/2026-12-22/luca_equipo_ia_portada.jpg",
+    "caption": "Esto es lo primero que veo cada mañana, y no lo hice yo.\n\nUn equipo de IA revisa mis anuncios, arma las tareas del día y prepara el contenido. Yo apruebo o descarto desde el celular.\n\nAhora lo hacemos para tu marca con Oficina 14, con abono mensual. Tomo 3 marcas nuevas por mes.\n\nEscribime AUDITORÍA por mensaje directo y miramos tu negocio gratis.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #inteligenciaartificial #marketingdigital",
+    "notas": "Editado del crudo IMG_1670 (101 s → 46 s): sin trabadas ni la parte que dijiste que no iba (analizador de anuncios). Placas: app, 14 empleados, aprobar, La hacemos por vos, checklist y cierre AUDITORÍA. Música original y subtítulos palabra por palabra. -14 LUFS.",
+    "autor": "Claude (edición)",
+    "creado": "2026-12-22T14:45:00-03:00",
+    "costo": 0
+  },
+  {
+    "id": "2026-12-22-luca-junio-doble",
+    "tipo": "reel",
+    "titulo": "Reel con tu cara: en junio cada peso rindió el doble",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-26T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-22/luca_junio_doble.mp4"
+    ],
+    "portada": "/contenido/2026-12-22/luca_junio_doble_portada.jpg",
+    "caption": "En una de mis marcas, en junio cada US$1 en anuncios devolvió US$7,46. En julio, US$3,37.\n\nLa diferencia fue la fecha: el Día del Padre es la más fuerte de esa marca. Cuánto invertir depende del producto, del nicho y del momento del año.\n\nNúmeros reales de Escalafy (tienda + Mercado Libre), 2026.\n\n¿Sabés cuáles son las fechas fuertes de tu marca? Escribime AUDITORÍA por mensaje directo y lo vemos juntos.\n\n#emprendedoresargentinos #ecommerce #publicidadenmeta #tiendaonline #marketingdigital",
+    "notas": "Editado del crudo IMG_1671 (60 s → 39 s). Se cortó 'que en otros meses' porque en mayo el retorno fue 6,71 (no la mitad); la placa muestra el dato verificado hoy en Escalafy: junio 7,46 vs julio 3,37. También se sacó la frase repetida de 'objeción/urgencia de compra'.",
+    "autor": "Claude (edición)",
+    "creado": "2026-12-22T14:45:00-03:00",
+    "costo": 0
+  }
 ]
