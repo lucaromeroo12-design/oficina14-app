@@ -127,5 +127,21 @@
   "autor": "Estudio de contenido",
   "creado": "2026-12-21T09:35:00-03:00",
   "costo": 0
+ },
+ {
+  "id": "2026-12-23-reel-auditoria-68-anuncios",
+  "tipo": "reel",
+  "titulo": "Reel: 68 anuncios, 5 hicieron 6 de cada 10 ventas (lo primero que miro en una auditoría)",
+  "objetivo": "auditoria",
+  "publicarEl": "2026-12-23T19:00:00-03:00",
+  "archivos": [
+   "/contenido/2026-12-23/o14_reel_auditoria_68.mp4"
+  ],
+  "portada": "/contenido/2026-12-23/reel_auditoria_68_portada.jpg",
+  "caption": "De 68 anuncios, 5 hicieron 6 de cada 10 ventas.\n\nEs lo primero que miro cuando audito una cuenta: dónde están las ventas y dónde se va la plata. En una semana de una de mis marcas, 30 anuncios no vendieron nada y se llevaron el 15% del presupuesto.\n\nPero no se apagan todos. La regla: si un anuncio ya gastó más de lo que te cuesta una venta y no vendió, afuera. Si gastó menos, todavía está juntando datos. Y la plata que liberás va a los que ya venden.\n\nNúmeros reales de Meta Ads (15 al 21/12).\n\n¿Querés que mire la tuya? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce",
+  "notas": "Miércoles sin crudos del vivo (esta tarea corre en la nube y no ve tu Mac), así que va un reel animado con dato real en lugar de clips. Si dejás el video del vivo, lo edito para el jueves o el viernes. Ganchos: (1) «68 anuncios. 5 hicieron 6 de cada 10 ventas.» ✔ elegido: número y resultado en el cuadro 0, positivo, sin nombre de marca ni «cayó»; (2) «US$450 en una semana en anuncios que no vendieron nada»; (3) «Lo primero que miro cuando audito tu cuenta». Estructura adaptada de las guías de reels 2026 (gancho en menos de 3 s, cambio cada 2-3 s, número concreto en el desarrollo, un solo CTA en pantalla al final; luzzidigital.com) y del estudio de Metricool 2026 (menos hashtags rinde más: dejé 3). Datos: Meta Ads de una de mis marcas, 15 al 21/12, los 68 anuncios con US$5 o más de gasto (data/sync, 22/12): US$2.962 y 163 compras; los 5 mejores suman 99 compras (60,7%); 30 sin compras gastaron US$450,15 (15,2%); costo promedio por venta US$18,17; de esos 30, 16 gastaron menos de eso (US$132,91) y 14 más (US$317,24), 12 de los cuales ya estaban pausados. 22 s, 7 escenas (cambio cada ~3 s), animación propia, música original hecha por código, −14 LUFS (medido −13,7). Sin IA generativa.",
+  "autor": "Estudio de contenido",
+  "creado": "2026-12-22T09:23:00-03:00",
+  "costo": 0
  }
 ]
