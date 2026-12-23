@@ -255,5 +255,21 @@
     "autor": "Claude (edición)",
     "creado": "2026-12-22T16:40:00-03:00",
     "costo": 0
+  },
+  {
+    "id": "2026-12-25-reel-ventana-navidad",
+    "tipo": "reel",
+    "titulo": "Reel: dos semanas antes de Navidad, cada US$1 rindió el doble (cuándo invertir en cada fecha)",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-25T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-25/o14_reel_ventana_navidad.mp4"
+    ],
+    "portada": "/contenido/2026-12-25/reel_ventana_navidad_portada.jpg",
+    "caption": "Dos semanas antes de Navidad, cada US$1 en anuncios devolvió US$6,25. La última semana, US$3,06.\n\nNo cambió el anuncio. Cambió la fecha: el regalo tiene que llegar a tiempo.\n\nLa regla que uso para cada fecha:\n1. Subí el presupuesto 2 semanas antes.\n2. Empujá mientras el envío llega.\n3. Bajá cuando cierra el último envío, no después.\n\nAño Nuevo, Reyes, San Valentín, Día de la Madre, Hot Sale, Día del Padre: cada marca tiene sus fechas.\n\nNúmeros reales de Meta Ads de una de mis marcas (1 al 22/12).\n\n¿Sabés cuándo invertir más en la tuya? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo y te armo el calendario con tus números.\n\nGuardalo para tu próxima fecha.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce",
+    "notas": "Mañana (24/12) ya tiene pieza (reel con tu cara «equipo de IA», 12:00), así que adelanté la del viernes 25: reel animado con dato real, 19:00. Ojo: es Navidad; si preferís no publicar ese día, movelo al 26 o 27. Enfoque según tus comentarios: saber cuándo invertir según la fecha, sin nombre de marca y sin decir que cayó. Ganchos: (1) «Dos semanas antes de Navidad, cada US$1 en anuncios rindió el doble» ✔ elegido: número y resultado en el primer cuadro, y se lee justo el día de Navidad; (2) «Hoy es Navidad: ¿cuándo tenías que invertir más?»; (3) «El último día no es el mejor día para invertir». Estructura adaptada del análisis de 200 reels virales de creatorsjet.com (gancho que nombra resultado en 2 s, resultado antes de que caiga la atención, se entiende sin sonido, razón para guardar: la regla de 3 pasos) y de las guías de reels 2026 de luzzidigital.com; sin copiar contenido. Datos: Meta Ads de una de mis marcas, diario del 1 al 22/12 (data/sync, 23/12); retorno = valor de compras ÷ gasto. 8–15/12: US$2.881,66 de gasto, 245 compras, US$18.020,49 → US$6,25 por US$1; 16–18/12: US$1.679,20 → US$6.886,52 → US$4,10; 19–22/12: US$1.064,32 → US$3.261,84 → US$3,06 (6,25 ÷ 3,06 = 2,04, «el doble»). El gráfico día por día usa los 22 valores reales. «El envío ya no llega para el 24» es mi lectura del corte (coincide con los anuncios de «entregamos hasta el 23»), no un dato medido. 22 s, 7 escenas (cambio cada ~3 s), animación propia, música original hecha por código, −14 LUFS (medido −14,1, pico −3,2 dB). Sin IA generativa.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-23T09:23:00-03:00",
+    "costo": 0
   }
 ]
