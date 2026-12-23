@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T07:43:11-03:00",
+  "actualizado": "2026-12-23T07:43:25-03:00",
   "metricas": [
     {
       "mes": "2025-12",
@@ -85,12 +85,12 @@
     "shopify": {
       "estado": "activa",
       "nota": "Ventas totales y pedidos por mes con ShopifyQL (ARS).",
-      "ultima": "2026-12-22T07:43:11-03:00"
+      "ultima": "2026-12-23T07:43:25-03:00"
     },
     "instagram": {
       "estado": "error",
       "nota": "Metricool no tiene ninguna red conectada para esta cuenta; no se pudieron leer seguidores ni alcance.",
-      "ultima": "2026-12-22T07:43:11-03:00"
+      "ultima": "2026-12-23T07:43:25-03:00"
     }
   },
   "resumen": "Sin ventas en diciembre hasta hoy; la única venta de los últimos 13 meses fue en noviembre ($59.990)."
