@@ -37,7 +37,7 @@
   },
   "2026-12-22-reel-vivo-hoy": {
     "estado": "publicado",
-    "comentario": null,
+    "comentario": "",
     "permalink": "https://www.instagram.com/reel/DhRF5a7IBPM/",
     "publicadoEn": "2026-12-22T22:10:00.961Z"
   },
@@ -84,6 +84,12 @@
     "publicadoEn": null
   },
   "2026-12-22-luca-r5": {
+    "estado": "pendiente",
+    "comentario": "",
+    "permalink": null,
+    "publicadoEn": null
+  },
+  "2026-12-25-reel-ventana-navidad": {
     "estado": "pendiente",
     "comentario": "",
     "permalink": null,
