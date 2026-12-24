@@ -271,5 +271,25 @@
     "autor": "Estudio de contenido",
     "creado": "2026-12-23T09:23:00-03:00",
     "costo": 0
+  },
+  {
+    "id": "2026-12-26-historias-preguntas-vivo",
+    "tipo": "historias",
+    "titulo": "3 historias: pasó Navidad, ¿qué hacés con tus anuncios? + caja de preguntas para el vivo del martes 29",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-26T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-26/vivo_preguntas_h1.jpg",
+      "/contenido/2026-12-26/vivo_preguntas_h2.jpg",
+      "/contenido/2026-12-26/vivo_preguntas_h3.jpg"
+    ],
+    "caption": "",
+    "notas": "Mañana (25/12) ya tiene pieza (reel «ventana de Navidad», 19:00), así que adelanté la del sábado 26: historias con caja de preguntas para el vivo del martes 29 a las 20 h (lo di por hecho según la semana tipo; si ese martes no hay vivo, avisame y cambio la fecha). El 26 también está tu reel «junio doble» a las 19:00: no se pisan (estas van 12:00). La 3 deja aire en el medio (y≈900–1270) para el sticker de PREGUNTAS, que solo se pone desde el celular: si las aprobás, publico la 1 y la 2 y te dejo la 3 para que la subas con el sticker (sugerido: «¿Qué querés saber sobre cuándo invertir?»). Ganchos: (1) «Pasó Navidad. ¿Y ahora qué hacés con tus anuncios?» ✔ elegido: nombra el momento exacto en que se publica y abre la duda que el vivo resuelve; (2) «Enero: ¿subís, sostenés o frenás la inversión?»; (3) «El error de enero: invertir igual que en diciembre». Estructura (gancho → valor con dato → una sola interacción, caja de preguntas sobre un tema acotado y no «preguntame lo que quieras») adaptada de las guías de historias 2026 de creatorsjet.com y skedsocial.com; sin copiar contenido. Datos: Escalafy de una de mis marcas (tienda + Mercado Libre), sync del 24/12; retorno = facturación ÷ inversión en anuncios del mes, en pesos: may 6,71 · jun 7,43 · jul 3,37 · ago 3,38 · sep 4,73 · oct 5,43 · nov 3,78 · dic 5,31 (parcial al 24/12). 3,37 ÷ 7,43 = 0,45 → «menos de la mitad». Abril queda afuera porque es el primer mes con datos y tiene poco volumen (45 ventas). Ojo: Escalafy hoy da junio 7,43; el reel «junio doble» (aprobado) dice 7,46, que era el dato de ese día. Sin nombre de marca y sin decir que «cayó»: el enfoque es saber cuándo invertir según la fecha. Zona segura respetada (todo entre 250 y 1500 px). Sin IA generativa.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-24T09:23:00-03:00",
+    "costo": 0,
+    "noPublicar": [
+      "/contenido/2026-12-26/vivo_preguntas_h3.jpg"
+    ]
   }
 ]
