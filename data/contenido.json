@@ -312,5 +312,26 @@
     "autor": "Estudio de contenido",
     "creado": "2026-12-25T09:23:00-03:00",
     "costo": 0
+  },
+  {
+    "id": "2026-12-28-carrusel-ctr-error",
+    "tipo": "carrusel",
+    "titulo": "Carrusel: mi anuncio con mejor CTR vendió 0 (error común: medir anuncios por los clics)",
+    "objetivo": "auditoria",
+    "publicarEl": "2026-12-28T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-28/ctr_error_s1.jpg",
+      "/contenido/2026-12-28/ctr_error_s2.jpg",
+      "/contenido/2026-12-28/ctr_error_s3.jpg",
+      "/contenido/2026-12-28/ctr_error_s4.jpg",
+      "/contenido/2026-12-28/ctr_error_s5.jpg",
+      "/contenido/2026-12-28/ctr_error_s6.jpg",
+      "/contenido/2026-12-28/ctr_error_s7.jpg"
+    ],
+    "caption": "Mi anuncio con mejor CTR de la semana vendió 0.\n\nY el que más vendió (8 ventas, US$10,46 por cada US$1) tenía peor CTR que la mitad de los anuncios.\n\nDe los 7 anuncios con CTR de 2% o más, 4 no vendieron nada. Y el que más plata se llevó devolvió US$1,79 por cada US$1, con mejor CTR que el ganador.\n\nEl clic es barato. La venta, no.\n\nAntes que el CTR miro:\n1. Retorno: valor de las ventas ÷ gasto.\n2. Costo por venta contra tu margen.\n3. Gasto sin ventas, con un tope.\n4. El CTR, al final: solo dice si el gancho frena el dedo.\n\nNúmeros reales de Meta Ads de una de mis marcas: 50 anuncios, del 19 al 25/12/2026.\n\n¿Tus anuncios venden o solo juntan clics? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo y te digo cuáles cortar y cuáles escalar.\n\nGuardalo para tu próxima revisión.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce #tiendaonline #marketingdigital",
+    "notas": "Lectura del día: mañana (27/12) ya tiene piezas (carrusel del vivo 12:00, pendiente, y tu reel r2 19:00), así que adelanté la del lunes 28: carrusel guardable de «error común en anuncios», auditoría, 12:00. Ese día también está tu reel r4 «plan mensual» a las 19:00: no se pisan. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2. Ganchos: (1) «Mi anuncio con mejor CTR vendió 0» ✔ elegido: número en la primera placa, contraintuitivo y tema nuevo (las piezas anteriores fueron calendario/fechas y concentración de ventas); (2) «Dejá de mirar los clics de tus anuncios»; (3) «Mi mejor anuncio tenía peor CTR que la mitad». Estructura de «mito/error caro» (gancho con número → prueba con gráfico → comparación → por qué pasa → checklist guardable → CTA con palabra clave) adaptada de las guías de carruseles de luzzidigital.com (estructura que genera guardados y patrones de carruseles virales); sin copiar contenido. Datos: Meta Ads de una de mis marcas (data/sync del 26/12 07:43), 50 anuncios con US$5 o más de gasto entre el 19 y el 25/12; retorno = valor de compras ÷ gasto. Mejor CTR: 2,81%, gasto US$5,23, 0 ventas (ojo: gastó poco, por eso la placa 3 refuerza con los 7 anuncios de CTR ≥2%: 4 sin ventas, gasto total de esos 4 US$44,53). El que más vendió: CTR 1,39%, US$46,52, 8 ventas, US$486,72 → 10,46 (25 de los otros 49 tenían mejor CTR → «peor que la mitad»). El que más gastó: CTR 1,65%, US$119,14, 3 ventas, US$213 → 1,79 (10,46 ÷ 1,79 = 5,8 → «casi 6 veces menos»). El gráfico de la placa 2 usa los 50 puntos reales (tamaño = gasto). Matiz honesto: en general la relación CTR–retorno es débil, no negativa (hay un anuncio con CTR 2,27% y US$18,42 por US$1, se ve en el gráfico); por eso el texto dice «más clics no es más ventas», no «más clics es menos ventas». El tope de US$20 sin venta es la regla que propuso el análisis de la oficina para esta marca; las razones de la placa 5 son criterio general, no datos. Sin nombre de marca ni nombres de anuncios. Sin IA generativa (no hacía falta para un carrusel de datos), sin gasto.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-26T09:23:00-03:00",
+    "costo": 0
   }
 ]
