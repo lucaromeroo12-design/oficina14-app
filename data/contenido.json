@@ -333,5 +333,41 @@
     "autor": "Estudio de contenido",
     "creado": "2026-12-26T09:23:00-03:00",
     "costo": 0
+  },
+  {
+    "id": "2026-12-29-historias-vivo-hoy",
+    "tipo": "historias",
+    "titulo": "3 historias: hoy 20 h armamos tu plan de enero (cuenta regresiva del vivo del martes 29)",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-29T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-29/vivo_hoy29_h1.jpg",
+      "/contenido/2026-12-29/vivo_hoy29_h2.jpg",
+      "/contenido/2026-12-29/vivo_hoy29_h3.jpg"
+    ],
+    "caption": "",
+    "notas": "Lectura del día: mañana (28/12) ya tiene piezas (carrusel CTR 12:00 y tu reel r4 19:00), así que adelanté la de pasado mañana, martes 29: historias de cuenta regresiva 12:00 + reel recordatorio 18:00, como pide la semana tipo. Doy por hecho que el vivo del martes 29 a las 20 h sigue en pie (como el carrusel del 27 y las historias del 26); si no, avisame y cambio la fecha. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2. La 1 deja aire abajo (y≈1150–1480) para el sticker de cuenta regresiva / recordatorio del vivo, que solo se pone desde el celular: si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker (y si podés, fijala en un destacado hasta las 20 h). Ganchos: (1) «Hoy 20 h · Armamos tu plan de enero» ✔ elegido: dice qué, cuándo y para qué en 2 segundos, y sigue el hilo del carrusel del 27; (2) «Casi la misma plata, +48% de facturación» (quedó como la 2, el dato que da motivo para entrar); (3) «Enero: ¿subís, sostenés o bajás?». El gráfico de la 2 usa escala real (las barras de inversión son cortas porque lo son). Estructura adaptada de guías de promoción de vivos (skedsocial.com: sticker de cuenta regresiva + recordatorio el mismo día + historias que explican el valor del evento; metricool.com: avisar por historias además del recordatorio del feed); sin copiar contenido. Zona segura respetada (todo entre 250 y 1500 px). Datos: Escalafy de una de mis marcas (tienda + Mercado Libre), data/sync del 27/12 07:43, en pesos. Nov: inversión $12.328.108, facturación $46.621.085, 356 ventas. Dic (todavía sin terminar, lo que llevaba el sync del 27): inversión $12.962.346, facturación $68.905.460, 567 ventas. Inversión +5,1% (12,96 ÷ 12,33 = 1,051) → «casi la misma plata»; facturación +47,8% (68,91 ÷ 46,62 = 1,478) → «+48%»; retorno 3,78 → 5,32. Diciembre está incompleto y aun así ya supera a noviembre: lo aclaro en pantalla con asterisco. Es comparación entre meses, no experimento: «cambió la fecha» es la lectura (diciembre = regalos), no un efecto medido. Dato nuevo: las piezas anteriores usaron junio vs julio, agosto vs septiembre, Meta diario de diciembre y CTR; noviembre vs diciembre mensual no se había usado. Sin nombre de marca y sin decir que cayó, según tus comentarios. Sin IA generativa (no hacía falta para piezas de datos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-27T09:23:00-03:00",
+    "costo": 0,
+    "noPublicar": [
+      "/contenido/2026-12-29/vivo_hoy29_h1.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-29-reel-vivo-hoy",
+    "tipo": "reel",
+    "titulo": "Reel: casi la misma plata, +48% de facturación (hoy 20 h en vivo: tu plan de enero)",
+    "objetivo": "vivo",
+    "publicarEl": "2026-12-29T18:00:00-03:00",
+    "archivos": [
+      "/contenido/2026-12-29/o14_vivo_hoy29.mp4"
+    ],
+    "portada": "/contenido/2026-12-29/vivo_hoy29_portada.jpg",
+    "caption": "Noviembre y diciembre: casi la misma plata en anuncios (+5%). Diciembre facturó 48% más, y todavía no terminó.\n\nNo cambió el anuncio. Cambió la fecha.\n\n¿Y en enero? ¿Subís, sostenés o bajás?\n\nHoy a las 20 h, en vivo, armamos tu plan de inversión de enero: qué fechas mueven a tu cliente, cuánto poner y cuándo frenar. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya. Activá el recordatorio.\n\nNúmeros reales de Escalafy de una de mis marcas (tienda + Mercado Libre), noviembre y diciembre 2026.\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+    "notas": "Lectura del día: mañana (28/12) ya tiene piezas (carrusel CTR 12:00 y tu reel r4 19:00), así que adelanté la de pasado mañana, martes 29: historias de cuenta regresiva 12:00 + reel recordatorio 18:00, como pide la semana tipo. Doy por hecho que el vivo del martes 29 a las 20 h sigue en pie (como el carrusel del 27 y las historias del 26); si no, avisame y cambio la fecha. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2. 18,5 s, 6 escenas (cambio cada 2,5–3 s), gráficos de barras reales noviembre vs diciembre, animación propia, música original hecha por código (pad + pluck + bombo suave), −14,1 LUFS medido, pico −2,4 dBTP, H.264 30 fps. Ganchos: (1) «Casi la misma plata en anuncios. +48% de facturación» ✔ elegido: número en el primer segundo, contraintuitivo y nuevo; (2) «HOY · 20 h» (ya se usó el martes 22, por eso quedó para el cierre); (3) «Enero no es diciembre». Se entiende sin sonido. Cada gráfico tiene su propia escala desde cero (inversión máx. 13,0; facturación máx. 68,9) y los valores escritos. Estructura adaptada de guías de promoción de vivos (skedsocial.com: sticker de cuenta regresiva + recordatorio el mismo día + historias que explican el valor del evento; metricool.com: avisar por historias además del recordatorio del feed); sin copiar contenido. Zona segura: todo entre 250 y 1500 px; revisé 6 cuadros del MP4 a tamaño real. Datos: Escalafy de una de mis marcas (tienda + Mercado Libre), data/sync del 27/12 07:43, en pesos. Nov: inversión $12.328.108, facturación $46.621.085, 356 ventas. Dic (todavía sin terminar, lo que llevaba el sync del 27): inversión $12.962.346, facturación $68.905.460, 567 ventas. Inversión +5,1% (12,96 ÷ 12,33 = 1,051) → «casi la misma plata»; facturación +47,8% (68,91 ÷ 46,62 = 1,478) → «+48%»; retorno 3,78 → 5,32. Diciembre está incompleto y aun así ya supera a noviembre: lo aclaro en pantalla con asterisco. Es comparación entre meses, no experimento: «cambió la fecha» es la lectura (diciembre = regalos), no un efecto medido. Dato nuevo: las piezas anteriores usaron junio vs julio, agosto vs septiembre, Meta diario de diciembre y CTR; noviembre vs diciembre mensual no se había usado. Sin nombre de marca y sin decir que cayó, según tus comentarios. Sin IA generativa (no hacía falta para piezas de datos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-27T09:23:00-03:00",
+    "costo": 0
   }
 ]
