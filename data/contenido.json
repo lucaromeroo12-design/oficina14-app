@@ -369,5 +369,21 @@
     "autor": "Estudio de contenido",
     "creado": "2026-12-27T09:23:00-03:00",
     "costo": 0
+  },
+  {
+    "id": "2027-01-01-reel-2meses-2026",
+    "tipo": "reel",
+    "titulo": "Reel: 2 meses hicieron el 46% de lo que facturó una de mis marcas en 2026 (tu 2027 se juega en tus fechas)",
+    "objetivo": "auditoria",
+    "publicarEl": "2027-01-01T19:00:00-03:00",
+    "archivos": [
+      "/contenido/2027-01-01/o14_reel_2meses_2026.mp4"
+    ],
+    "portada": "/contenido/2027-01-01/reel_2meses_2026_portada.jpg",
+    "caption": "2 meses hicieron el 46% de lo que facturó una de mis marcas en 2026.\n\nJunio (Día del Padre) y diciembre (Navidad) se llevaron el 36% de la inversión en anuncios y trajeron casi la mitad de la facturación. Cada $1 en anuncios devolvió $6,70 en esos dos meses y $4,39 el resto del año.\n\nMismo producto. Otra fecha.\n\nTu 2027, en 3 pasos:\n1. Marcá tus 2 o 3 fechas fuertes: las que mueven a tu cliente, no las del calendario.\n2. Guardá presupuesto para ellas y subilo antes, no el último día.\n3. El resto del año, probá y medí con un tope de gasto.\n\nNúmeros reales de Escalafy (tienda + Mercado Libre), abril a diciembre 2026 (diciembre al 28/12).\n\n¿Cuáles son las fechas de tu marca? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo y te armo el calendario con tus números.\n\nGuardalo para planificar tu año.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce #tiendaonline #marketingdigital",
+    "notas": "Lectura del día: mañana martes 29 ya tiene sus piezas (historias 12:00 y reel del vivo 18:00). Pasado mañana, miércoles 30, ya está cubierto por tu reel con cara r1 (19:00), que es justo lo que pide la semana tipo para el miércoles. El jueves 31 ya tiene tu reel r3 a las 12:00, que es el mismo horario del carrusel del jueves, así que no le sumé otra pieza al mismo horario. Por eso hice la del viernes 1/1: reel animado con un dato real, objetivo auditoría, 19:00. Ojo: es Año Nuevo. Lo pensé para ese día («Arranca 2027», tu plan del año), pero si preferís no publicar en el feriado, movelo al 2 o al 3 de enero; también funciona. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2. Ganchos: (1) «2 meses hicieron el 46% de lo que facturó una de mis marcas en 2026» ✔ elegido: número en el primer segundo y dato nuevo (las piezas anteriores compararon junio contra julio, nov contra dic o semanas de diciembre; esta mira el año entero); (2) «Feliz 2027: ¿ya sabés en qué meses vas a invertir más?»; (3) «No inviertas parejo en 2027». Enfoque según tus comentarios: saber en qué fechas invertir más y por qué, sin nombre de marca y sin decir que cayó. Estructura (resultado en los primeros 3 s, una sola idea, se entiende sin sonido, lista de 3 pasos guardable, CTA concreto con palabra clave) adaptada de la guía de reels 2026 de shortgenius.com; sin copiar contenido. 21 s, 6 escenas (cambio cada 3 a 4 s, con animación adentro de cada una), gráfico de barras con los 9 meses reales y barras de proporción a escala. Música original hecha por código (pad + arpegio + bombo suave), −14,3 LUFS medido, H.264 30 fps. Zona segura: todo entre 250 y 1500 px; revisé las 6 escenas en el HTML y 6 cuadros del MP4 a tamaño real. Datos: Escalafy de una de mis marcas (tienda + Mercado Libre), data/sync del 28/12 07:43, en pesos. Total abr–dic: facturación $548,9 M, inversión $105,3 M. Junio $181,5 M / $24,4 M; diciembre $69,3 M / $13,0 M (parcial al 28/12). Jun+dic: facturación $250,8 M ÷ 548,9 = 45,7% → «46%»; inversión $37,4 M ÷ 105,3 = 35,6% → «36%»; retorno 250,8 ÷ 37,4 = 6,70; resto del año (298,1 ÷ 67,9) = 4,39. «En 2026» = los 9 meses con datos (no hay antes de abril); lo aclara la fuente en pantalla y en el caption. Diciembre todavía no cerró: si sube, el 46% sube un poco más, así que el gancho no se vuelve falso. Sin IA generativa: no hacía falta para un reel de gráficos, así que no gasté créditos.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-28T09:23:00-03:00",
+    "costo": 0
   }
 ]
