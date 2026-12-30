@@ -405,5 +405,27 @@
     "noPublicar": [
       "/contenido/2027-01-02/vivo_preguntas5_h3.jpg"
     ]
+  },
+  {
+    "id": "2027-01-03-carrusel-vivo-costo-venta",
+    "tipo": "carrusel",
+    "titulo": "Carrusel: después del Día del Padre cada venta costó el doble (anuncio del vivo del martes 5: tu plan de enero)",
+    "objetivo": "vivo",
+    "publicarEl": "2027-01-03T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2027-01-03/vivo5_s1.jpg",
+      "/contenido/2027-01-03/vivo5_s2.jpg",
+      "/contenido/2027-01-03/vivo5_s3.jpg",
+      "/contenido/2027-01-03/vivo5_s4.jpg",
+      "/contenido/2027-01-03/vivo5_s5.jpg",
+      "/contenido/2027-01-03/vivo5_s6.jpg",
+      "/contenido/2027-01-03/vivo5_s7.jpg"
+    ],
+    "caption": "Después del Día del Padre, cada venta le costó el doble a una de mis marcas: de $15.695 en junio a $34.170 en julio.\n\nNo cambió el producto. Cambió la fecha. En julio ya no había regalo que comprar, y la inversión siguió en 3 de cada 4 pesos de junio.\n\nSe repitió en agosto y en noviembre: más de $34.000 por venta. En junio y diciembre, con la fecha encima, mucho menos.\n\nEnero viene después de Navidad. En el carrusel te dejo 3 señales para no pagar cada venta el doble.\n\nMartes 5 a las 20 h, en vivo, armamos tu plan de enero semana a semana: qué fechas mueven a tu cliente, cuánto poner y cuándo frenar. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya. Activá el recordatorio.\n\n¿Cuál es la fecha que más vende tu marca? Contame en comentarios.\n\nCosto por venta = inversión en anuncios ÷ ventas (tienda + Mercado Libre). Números reales de Escalafy, abril a diciembre 2026 (diciembre al 30/12).\n\n#emprendedoresargentinos #ecommerce #tiendaonline #publicidadenmeta #marketingdigital",
+    "notas": "Lectura del día: mañana jueves 31 ya tiene tu reel r3 (12:00), el viernes 1/1 el reel «2 meses» (19:00) y el sábado 2 las historias de preguntas (12:00) + tu reel r5 (19:00). Lo primero sin cubrir es el domingo 3: pieza que anuncia el vivo del martes, como pide la semana tipo. Hice carrusel (y no reel) porque del 31 al 2 ya hay tres reels seguidos. Doy por hecho que el vivo del martes 5 de enero a las 20 h sigue en pie (igual que las historias del 2); si no, avisame y cambio la fecha. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2.\nGanchos: (1) «Después del Día del Padre, cada venta costó el doble» ✔ elegido: número en la primera placa, métrica nueva (costo por venta mensual no se había usado; las piezas anteriores usaron facturación, retorno o semanas en dólares) y conecta directo con enero = el mes después de Navidad; (2) «Enero es el mes más peligroso para tus anuncios» (sin número, más alarmista); (3) «El mes después de tu fecha fuerte es el más caro del año» (no es exacto: agosto fue apenas más caro que julio).\nEnfoque según tus comentarios: saber cuándo invertir según la fecha, sin nombre de marca y sin decir que la marca cayó (la baja de ventas se explica como demanda de temporada: «pasado el regalo, la gente compra menos»).\nEstructura (gancho con número → gráfico de prueba → comparación → patrón → lista guardable de 3 → vivo → CTA con palabra clave + guardar) adaptada de la guía de carruseles de adaptlypost.com (una idea por placa, 7–10 placas, última placa con CTA de guardar) y del estudio de tendencias 2026 de metricool.com (pedir guardados y comentarios mejora resultados: por eso el caption cierra con una pregunta); sin copiar contenido.\nDatos: Escalafy de una de mis marcas (tienda + Mercado Libre), data/sync del 30/12 07:43, en pesos. Costo por venta = inversión ÷ ventas: abr 19.054 · may 17.455 · jun 15.695 (24.437.267 ÷ 1.557) · jul 34.170 (17.905.340 ÷ 524) · ago 35.356 · sep 25.492 · oct 22.942 · nov 34.630 · dic 22.549 (parcial al 30/12). Jul ÷ jun = 2,18 → «el doble». Inversión jul ÷ jun = 73% («3 de cada 4 pesos»); ventas jul ÷ jun = 34%. Ojo: las ventas incluyen las orgánicas y las de Mercado Libre, así que es costo por venta total, no CPA de Meta; lo aclaro en el gráfico y en el caption. Es comparación entre meses, no experimento. Septiembre y octubre aparecen honestos (sin fecha pero más baratos, porque se invirtió menos), lo que refuerza la señal 2.\nControl de calidad: miré las 7 placas a tamaño real; corregí un pie de gráfico que pisaba el logo, una línea que se cortaba en la placa 4 y la alineación de números en la 5. Sin IA generativa (no hacía falta para una pieza de datos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-30T09:23:00-03:00",
+    "costo": 0,
+    "noPublicar": []
   }
 ]
