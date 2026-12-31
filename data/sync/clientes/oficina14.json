@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T07:43:40-03:00",
+  "actualizado": "2026-12-31T07:43:15-03:00",
   "metricas": [
     {
       "mes": "2025-12",
@@ -85,12 +85,12 @@
     "shopify": {
       "estado": "activa",
       "nota": "Ventas totales y pedidos por mes con ShopifyQL (ARS). La tienda que devuelve el conector es t0vngg-ap.myshopify.com (\"My Store\"), sin el dominio oficina14.com: conviene confirmar que sea la correcta.",
-      "ultima": "2026-12-30T07:43:40-03:00"
+      "ultima": "2026-12-31T07:43:15-03:00"
     },
     "instagram": {
       "estado": "error",
       "nota": "Metricool no tiene ninguna red conectada para esta cuenta; no se pudieron leer seguidores ni alcance.",
-      "ultima": "2026-12-30T07:43:40-03:00"
+      "ultima": "2026-12-31T07:43:15-03:00"
     }
   },
   "resumen": "La tienda no registra ventas en los últimos 13 meses (0 pedidos de diciembre 2025 a hoy)."
