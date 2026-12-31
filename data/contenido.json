@@ -427,5 +427,28 @@
     "creado": "2026-12-30T09:23:00-03:00",
     "costo": 0,
     "noPublicar": []
+  },
+  {
+    "id": "2027-01-04-carrusel-mismo-anuncio",
+    "tipo": "carrusel",
+    "titulo": "Carrusel: mismo anuncio, misma plata, 3 ventas contra 0 (antes de apagar un anuncio, mirá dónde corre)",
+    "objetivo": "auditoria",
+    "publicarEl": "2027-01-04T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2027-01-04/campanas_s1.jpg",
+      "/contenido/2027-01-04/campanas_s2.jpg",
+      "/contenido/2027-01-04/campanas_s3.jpg",
+      "/contenido/2027-01-04/campanas_s4.jpg",
+      "/contenido/2027-01-04/campanas_s5.jpg",
+      "/contenido/2027-01-04/campanas_s6.jpg",
+      "/contenido/2027-01-04/campanas_s7.jpg",
+      "/contenido/2027-01-04/campanas_s8.jpg"
+    ],
+    "caption": "Mismo anuncio. Misma plata. 3 ventas contra 0.\n\nEl mismo video de una de mis marcas corrió en 2 campañas la misma semana. En una gastó US$18,17 y trajo 3 ventas (US$303,58). En la otra gastó US$18,11 y no vendió nada.\n\n¿El anuncio es malo? Sumado, devolvió US$8,37 por cada US$1, y cada venta costó menos que el promedio de la cuenta. El anuncio vende. Lo que hay que decidir es dónde poner la plata.\n\nAntes de apagar o escalar un anuncio, miro:\n1. ¿Está en más de una campaña? Lo juzgo por el total.\n2. ¿Gastó más que lo que te cuesta una venta? Si no, todavía junta datos.\n3. ¿Dónde vende? Lo corto donde gastó más que una venta sin vender y paso esa plata adonde sí vende.\n4. ¿Cuál es el tope? Cuánto puede gastar sin vender, decidido antes.\n\nNúmeros reales de Meta Ads de una de mis marcas, del 24 al 30/12/2026.\n\n¿Tenés el mismo anuncio en varias campañas? Tomo 3 marcas nuevas por mes. Escribime AUDITORÍA por mensaje directo y te digo cuáles cortar, cuáles escalar y dónde poner la plata.\n\nGuardalo para tu próxima revisión.\n\n#emprendedoresargentinos #publicidadenmeta #ecommerce",
+    "notas": "Lectura del día: mañana viernes 1/1 ya tiene el reel «2 meses» (19:00), el sábado 2 las historias de preguntas (12:00) + tu reel r5, y el domingo 3 el carrusel del vivo. Lo primero sin cubrir es el lunes 4: carrusel guardable (error común en anuncios), objetivo auditoría, 12:00. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2.\nGanchos: (1) «Mismo anuncio. Misma plata. 3 ventas contra 0.» ✔ elegido: número en la primera placa, intriga y tema nuevo (las piezas anteriores usaron fechas/calendario, concentración de ventas, CTR y costo por venta mensual); (2) «Antes de apagar un anuncio, mirá esto» (sin número); (3) «El error de juzgar un anuncio por una sola campaña» (más largo y menos concreto).\nEstructura (comparación lado a lado → giro «¿entonces es malo?» → segunda prueba → por qué pasa → checklist guardable → aplicado a los datos → CTA con palabra clave + guardar) adaptada de los patrones de carrusel «comparación lado a lado» y «errores caros» de luzzidigital.com (portada concreta, un punto por placa, menos de 10 placas) y del estudio Metricool 2026 citado en puromarketing.com (carruseles ×9 guardados vs foto; pregunta explícita +36,7% comentarios; hashtags restan: dejé 3). Sin copiar contenido.\nDatos: Meta Ads de una de mis marcas, data/sync del 31/12 07:43, anuncios con US$5 o más de gasto entre el 24 y el 30/12. El mismo video (mismo nombre de anuncio) en 2 campañas: A US$18,17 · 3 compras · US$303,58 (16,71 por US$1); B US$18,11 · 0. Sumado: US$36,28, 3 compras, US$303,58 → 8,37 por US$1, US$12,09 por venta. Promedio de la cuenta en la semana (diario 24–30/12): US$199,83 ÷ 15 compras = US$13,32. Segundo anuncio en 3 campañas: remarketing (público activo 30 días) US$13,83 · 1 · US$95,06; gente nueva amplio US$6,48 · 0; gente nueva similar a compradores US$5,76 · 1 · US$61,13 (10,61 por US$1). «Volvieron» = valor de compras atribuido por Meta. La placa 7 aplica la regla «gastó más que una venta sin vender → cortar ahí», que coincide con lo que propuso el análisis de la oficina para esta marca. Matiz honesto: con montos tan chicos la diferencia entre campañas puede ser azar; por eso el mensaje es «juzgalo por el total y con un tope», no «la campaña B es mala». Las razones de la placa 5 son criterio general, no datos. Sin nombre de marca, de campañas ni de anuncios.\nControl de calidad: miré las 8 placas a tamaño real; corregí la placa 4 (el texto se pasaba del margen), la 7 (textos cortados y la línea punteada pisaba números: rehice el gráfico con los valores a la izquierda), la 3 (barras desalineadas) y la 1 («Deslizá» pegado a la fuente). Números verificados contra data/sync. Sin IA generativa (no hacía falta para un carrusel de datos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2026-12-31T09:23:00-03:00",
+    "costo": 0,
+    "noPublicar": []
   }
 ]
