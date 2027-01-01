@@ -450,5 +450,41 @@
     "creado": "2026-12-31T09:23:00-03:00",
     "costo": 0,
     "noPublicar": []
+  },
+  {
+    "id": "2027-01-05-historias-vivo-hoy",
+    "tipo": "historias",
+    "titulo": "3 historias: hoy 20 h armamos tu plan de enero + 10 días trajeron 2 de cada 3 ventas de diciembre (cuenta regresiva del vivo del martes 5)",
+    "objetivo": "vivo",
+    "publicarEl": "2027-01-05T12:00:00-03:00",
+    "archivos": [
+      "/contenido/2027-01-05/vivo_hoy5_h1.jpg",
+      "/contenido/2027-01-05/vivo_hoy5_h2.jpg",
+      "/contenido/2027-01-05/vivo_hoy5_h3.jpg"
+    ],
+    "caption": "",
+    "notas": "Lectura del día: mañana sábado 2 ya tiene las historias de preguntas (12:00) + tu reel r5 (19:00), y pasado mañana domingo 3 el carrusel del vivo; el lunes 4 también está cubierto (carrusel «mismo anuncio»). Lo primero sin cubrir es el martes 5: historias de cuenta regresiva 12:00 + reel recordatorio 18:00, como pide la semana tipo. Doy por hecho que el vivo del martes 5 de enero a las 20 h sigue en pie (como las historias del 2 y el carrusel del 3); si no, avisame y cambio la fecha. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2.\nGanchos: (1) «10 días trajeron 2 de cada 3 ventas de diciembre» ✔ elegido: número en el primer segundo, dato nuevo (ya se usaron nov vs dic, semana de Navidad vs la anterior, costo por venta mensual y junio+diciembre) y lleva directo a la pregunta del vivo: ¿cuáles son tus 10 días de enero?; (2) «Después del 18, cada venta costó 60% más» (quedó como segunda escena / tercera historia); (3) «HOY 20 h: tu plan de enero» (ya se usó como gancho el 22 y el 29, quedó para el cierre).\nEnfoque según tus comentarios: saber en qué días empujar y cuándo frenar, sin nombre de marca y sin decir que la marca cayó.\nDatos: Meta Ads de una de mis marcas, diario del 2 al 31/12/2026 (data/sync del 01/01 07:43, en dólares). Total: 473 compras, US$7.288,18 de gasto. 9 al 18/12: 319 compras (67,4% → «2 de cada 3»), gasto US$4.374,86 → US$13,71 por venta. 19 al 24/12: 56 compras, gasto US$1.229,57 → US$21,96 por venta. 21,96 ÷ 13,71 = 1,60 → «60% más». Pico: 15/12 con 51 compras. Son compras atribuidas por Meta (no incluyen Mercado Libre ni orgánico) y el diario empieza el 2/12 (falta el 1/12): lo aclaro en pantalla. Es lectura de los números, no un experimento: no digo por qué se encareció (puede ser demanda, competencia o envíos), solo que pasó.\nLa 1 deja aire abajo (y≈1400–1500 y debajo del texto) para el sticker de cuenta regresiva / recordatorio del vivo, que solo se pone desde el celular: si las aprobás, publico la 2 y la 3 y te dejo la 1 para que la subas con el sticker (y si podés, fijala en un destacado hasta las 20 h). Estructura (historia con cuenta regresiva → historias que explican el valor del vivo con un dato → CTA en la última) adaptada de skedsocial.com (reforzar el sticker de cuenta regresiva con historias que expliquen qué se lleva la audiencia, recordatorio el día del evento, destacado) y tiendanube.com (poco texto por historia, serie corta); sin copiar contenido. Gráfico de compras por día a escala real desde cero, con el tramo 9–18 marcado. Control de calidad: miré las 3 placas a tamaño real; corregí la etiqueta del tramo que pisaba la barra más alta, la fecha 31/12 que se salía del margen y el tamaño de los montos de la 3. Zona segura respetada (todo entre 250 y 1500 px). Sin IA generativa (no hacía falta para piezas de datos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2027-01-01T09:23:00-03:00",
+    "costo": 0,
+    "noPublicar": [
+      "/contenido/2027-01-05/vivo_hoy5_h1.jpg"
+    ]
+  },
+  {
+    "id": "2027-01-05-reel-vivo-hoy",
+    "tipo": "reel",
+    "titulo": "Reel: 10 días trajeron 2 de cada 3 ventas de diciembre (hoy 20 h en vivo: tus 10 días de enero)",
+    "objetivo": "vivo",
+    "publicarEl": "2027-01-05T18:00:00-03:00",
+    "archivos": [
+      "/contenido/2027-01-05/o14_vivo_hoy5.mp4"
+    ],
+    "portada": "/contenido/2027-01-05/vivo_hoy5_portada.jpg",
+    "caption": "10 días trajeron 2 de cada 3 ventas de diciembre.\n\nEn los anuncios de una de mis marcas, del 9 al 18 de diciembre entraron 319 de las 473 compras del mes. No fue el día antes de Navidad: fue una semana y media antes.\n\nY después del 18, cada venta costó 60% más: US$13,71 contra US$21,96.\n\nNo es solo cuánto ponés. Es cuándo.\n\n¿Cuáles son tus 10 días de enero? Depende de tu cliente, no del calendario.\n\nHoy a las 20 h, en vivo, los encontramos juntos y armamos tu plan de enero: qué días empujar, cuánto poner y cuándo frenar. Y audito en vivo la cuenta de uno de ustedes.\n\n👉 Mandame QUIERO por mensaje directo y puede ser la tuya. Activá el recordatorio.\n\nNúmeros reales de Meta Ads de una de mis marcas, 2 al 31/12/2026. Costo por venta = gasto ÷ compras.\n\n#emprendedoresargentinos #ecommerce #publicidadenmeta #tiendaonline #marketingdigital",
+    "notas": "Lectura del día: mañana sábado 2 ya tiene las historias de preguntas (12:00) + tu reel r5 (19:00), y pasado mañana domingo 3 el carrusel del vivo; el lunes 4 también está cubierto (carrusel «mismo anuncio»). Lo primero sin cubrir es el martes 5: historias de cuenta regresiva 12:00 + reel recordatorio 18:00, como pide la semana tipo. Doy por hecho que el vivo del martes 5 de enero a las 20 h sigue en pie (como las historias del 2 y el carrusel del 3); si no, avisame y cambio la fecha. Sin piezas con «cambios» pendientes: las dos que pediste rehacer ya tienen su v2.\nGanchos: (1) «10 días trajeron 2 de cada 3 ventas de diciembre» ✔ elegido: número en el primer segundo, dato nuevo (ya se usaron nov vs dic, semana de Navidad vs la anterior, costo por venta mensual y junio+diciembre) y lleva directo a la pregunta del vivo: ¿cuáles son tus 10 días de enero?; (2) «Después del 18, cada venta costó 60% más» (quedó como segunda escena / tercera historia); (3) «HOY 20 h: tu plan de enero» (ya se usó como gancho el 22 y el 29, quedó para el cierre).\nEnfoque según tus comentarios: saber en qué días empujar y cuándo frenar, sin nombre de marca y sin decir que la marca cayó.\nDatos: Meta Ads de una de mis marcas, diario del 2 al 31/12/2026 (data/sync del 01/01 07:43, en dólares). Total: 473 compras, US$7.288,18 de gasto. 9 al 18/12: 319 compras (67,4% → «2 de cada 3»), gasto US$4.374,86 → US$13,71 por venta. 19 al 24/12: 56 compras, gasto US$1.229,57 → US$21,96 por venta. 21,96 ÷ 13,71 = 1,60 → «60% más». Pico: 15/12 con 51 compras. Son compras atribuidas por Meta (no incluyen Mercado Libre ni orgánico) y el diario empieza el 2/12 (falta el 1/12): lo aclaro en pantalla. Es lectura de los números, no un experimento: no digo por qué se encareció (puede ser demanda, competencia o envíos), solo que pasó.\n20 s, 6 escenas (cambio cada 3 a 3,6 s, con animación adentro de cada una: contador, barras que crecen, montos que suben), gráfico de compras por día real, se entiende sin sonido. Música original hecha por código (pad + arpegio + bombo suave), −13,9 LUFS medido, pico −1,3 dBFS, H.264 30 fps. Estructura (dato en el primer segundo → prueba con gráfico → giro → pregunta que abre el vivo → CTA con hora y palabra clave) adaptada de guías de promoción de vivos (skedsocial.com: recordatorio el día del evento explicando qué se lleva la audiencia); sin copiar contenido. Zona segura: todo entre 250 y 1500 px; revisé 6 cuadros del MP4 a tamaño real (2, 5,7, 9, 12, 14,7 y 18,7 s). Sin IA generativa (no hacía falta para un reel de gráficos): costo 0.",
+    "autor": "Estudio de contenido",
+    "creado": "2027-01-01T09:23:00-03:00",
+    "costo": 0
   }
 ]
