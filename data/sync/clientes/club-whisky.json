@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T07:43:15-03:00",
+  "actualizado": "2027-01-01T07:43:30-03:00",
   "metricas": [
     {
       "mes": "2026-04",
@@ -59,9 +59,16 @@
     },
     {
       "mes": "2026-12",
-      "facturacion": 70476498.35,
-      "ventas": 581,
-      "inversion": 13132180.35,
+      "facturacion": 70753471.35,
+      "ventas": 583,
+      "inversion": 13153458.51,
+      "fuente": "Escalafy"
+    },
+    {
+      "mes": "2027-01",
+      "facturacion": 0,
+      "ventas": 0,
+      "inversion": 993.0,
       "fuente": "Escalafy",
       "nota": "parcial"
     }
@@ -70,33 +77,27 @@
     "escalafy": {
       "estado": "activa",
       "nota": "Facturación, ventas e inversión por mes (ARS). Sin datos antes de abril 2026.",
-      "ultima": "2026-12-31T07:43:15-03:00"
+      "ultima": "2027-01-01T07:43:30-03:00"
     },
     "meta": {
       "estado": "activa",
-      "nota": "Diario de 30 días y 12 anuncios con gasto de US$5 o más en los últimos 7 días (592 anuncios revisados en 2 páginas).",
-      "ultima": "2026-12-31T07:43:15-03:00"
+      "nota": "Diario de 30 días y 12 anuncios con gasto de US$5 o más en los últimos 7 días (592 anuncios revisados en 3 páginas).",
+      "ultima": "2027-01-01T07:43:30-03:00"
     },
     "tiendanube": {
       "estado": "activa",
-      "nota": "Tienda conectada y leída; no completó meses porque Escalafy cubre los 13 meses.",
-      "ultima": "2026-12-31T07:43:15-03:00"
+      "nota": "Tienda leída; no tiene ventas antes de abril 2026, así que no completó meses (Escalafy cubre el resto).",
+      "ultima": "2027-01-01T07:43:30-03:00"
     }
   },
   "anuncios": {
     "moneda": "USD",
     "fuente": "Meta Ads · act_1353772212788366",
     "periodo": {
-      "desde": "2026-12-24",
-      "hasta": "2026-12-30"
+      "desde": "2026-12-25",
+      "hasta": "2026-12-31"
     },
     "diario": [
-      {
-        "fecha": "2026-12-01",
-        "gasto": 369.56,
-        "compras": 12,
-        "valor": 729.79
-      },
       {
         "fecha": "2026-12-02",
         "gasto": 297.76,
@@ -135,7 +136,7 @@
       },
       {
         "fecha": "2026-12-08",
-        "gasto": 186,
+        "gasto": 186.0,
         "compras": 17,
         "valor": 1301.33
       },
@@ -177,7 +178,7 @@
       },
       {
         "fecha": "2026-12-15",
-        "gasto": 474,
+        "gasto": 474.0,
         "compras": 51,
         "valor": 3787.31
       },
@@ -267,9 +268,15 @@
       },
       {
         "fecha": "2026-12-30",
-        "gasto": 18.29,
+        "gasto": 18.3,
         "compras": 0,
         "valor": 0
+      },
+      {
+        "fecha": "2026-12-31",
+        "gasto": 12.76,
+        "compras": 1,
+        "valor": 76.12
       }
     ],
     "lista": [
@@ -277,140 +284,126 @@
         "id": "120255605786450616",
         "nombre": "S57 · PROMO-V3 Promo extendida · Hasta el 31/12",
         "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 30.77,
+        "estado": "PAUSED",
+        "gasto": 28.65,
         "compras": 1,
         "valor": 93.97,
-        "costoVenta": 30.77,
-        "retorno": 3.05,
-        "frecuencia": 2.45,
-        "ctr": 1.2,
+        "costoVenta": 28.65,
+        "retorno": 3.28,
+        "frecuencia": 2.44,
+        "ctr": 1.16,
         "semaforo": "medio"
-      },
-      {
-        "id": "120255605786470616",
-        "nombre": "S57 · PROMO-I2 ¿Te quedaste sin tu kit? · La promo sigue",
-        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 23.87,
-        "compras": 2,
-        "valor": 181.93,
-        "costoVenta": 11.94,
-        "retorno": 7.62,
-        "frecuencia": 2.29,
-        "ctr": 1.01,
-        "semaforo": "ganador"
       },
       {
         "id": "120255151987440616",
         "nombre": "BIDCAP · S48_BF-I4_LlevaMasPagaMenos_Escalera_9x16_A_v1",
         "campana": "BIDCAP · Ventas · Puja US$18 · CBO US$150",
-        "estado": "ACTIVE",
-        "gasto": 18.99,
+        "estado": "PAUSED",
+        "gasto": 18.14,
         "compras": 2,
         "valor": 208.09,
-        "costoVenta": 9.49,
-        "retorno": 10.96,
-        "frecuencia": 2.65,
-        "ctr": 1.21,
+        "costoVenta": 9.07,
+        "retorno": 11.47,
+        "frecuencia": 2.77,
+        "ctr": 1.35,
         "semaforo": "ganador"
-      },
-      {
-        "id": "120255605786460616",
-        "nombre": "S57 · PROMO-I1 Extendimos la promo · Todo diciembre",
-        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 18.36,
-        "compras": 1,
-        "valor": 64.18,
-        "costoVenta": 18.36,
-        "retorno": 3.5,
-        "frecuencia": 2.2,
-        "ctr": 1.15,
-        "semaforo": "medio"
-      },
-      {
-        "id": "120255605786430616",
-        "nombre": "S57 · PROMO-V1 Extendimos la promo · Todo diciembre",
-        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 18.17,
-        "compras": 3,
-        "valor": 303.58,
-        "costoVenta": 6.06,
-        "retorno": 16.71,
-        "frecuencia": 2.24,
-        "ctr": 0.96,
-        "semaforo": "ganador"
-      },
-      {
-        "id": "120255605797660616",
-        "nombre": "S57 · PROMO-V1 Extendimos la promo · Todo diciembre",
-        "campana": "BIDCAP · Ventas · Puja US$18 · CBO US$150",
-        "estado": "ACTIVE",
-        "gasto": 18.11,
-        "compras": 0,
-        "valor": 0.0,
-        "costoVenta": null,
-        "retorno": 0.0,
-        "frecuencia": 2.05,
-        "ctr": 1.17,
-        "semaforo": "datos"
       },
       {
         "id": "120255638893640616",
         "nombre": "S58 · EVG-V1 Ritual 5 pasos · Así se ahúma",
         "campana": "EVG 3 · Remarketing · Público activo 30d · ABO · Puja US$22",
         "estado": "ACTIVE",
-        "gasto": 13.83,
+        "gasto": 15.27,
         "compras": 1,
         "valor": 95.06,
-        "costoVenta": 13.83,
-        "retorno": 6.87,
-        "frecuencia": 2.46,
-        "ctr": 0.91,
+        "costoVenta": 15.27,
+        "retorno": 6.23,
+        "frecuencia": 2.65,
+        "ctr": 0.9,
         "semaforo": "medio"
+      },
+      {
+        "id": "120255605786460616",
+        "nombre": "S57 · PROMO-I1 Extendimos la promo · Todo diciembre",
+        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
+        "estado": "PAUSED",
+        "gasto": 13.62,
+        "compras": 1,
+        "valor": 64.18,
+        "costoVenta": 13.62,
+        "retorno": 4.71,
+        "frecuencia": 2.17,
+        "ctr": 1.11,
+        "semaforo": "medio"
+      },
+      {
+        "id": "120255605786470616",
+        "nombre": "S57 · PROMO-I2 ¿Te quedaste sin tu kit? · La promo sigue",
+        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
+        "estado": "PAUSED",
+        "gasto": 13.57,
+        "compras": 1,
+        "valor": 70.54,
+        "costoVenta": 13.57,
+        "retorno": 5.2,
+        "frecuencia": 2.0,
+        "ctr": 1.01,
+        "semaforo": "medio"
+      },
+      {
+        "id": "120255605786430616",
+        "nombre": "S57 · PROMO-V1 Extendimos la promo · Todo diciembre",
+        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
+        "estado": "PAUSED",
+        "gasto": 12.65,
+        "compras": 3,
+        "valor": 303.58,
+        "costoVenta": 4.22,
+        "retorno": 24.0,
+        "frecuencia": 2.13,
+        "ctr": 0.87,
+        "semaforo": "ganador"
       },
       {
         "id": "120255638892280616",
         "nombre": "S58 · EVG-V2 Esperá, no lo tomes · UGC",
         "campana": "EVG 1 · Gente nueva · Amplio AR 25+ · Ritual · ABO · Puja US$22",
         "estado": "ACTIVE",
-        "gasto": 11.22,
+        "gasto": 12.26,
         "compras": 1,
         "valor": 61.1,
-        "costoVenta": 11.22,
-        "retorno": 5.45,
-        "frecuencia": 1.57,
-        "ctr": 1.3,
+        "costoVenta": 12.26,
+        "retorno": 4.98,
+        "frecuencia": 1.62,
+        "ctr": 1.38,
         "semaforo": "medio"
+      },
+      {
+        "id": "120255605797660616",
+        "nombre": "S57 · PROMO-V1 Extendimos la promo · Todo diciembre",
+        "campana": "BIDCAP · Ventas · Puja US$18 · CBO US$150",
+        "estado": "PAUSED",
+        "gasto": 11.16,
+        "compras": 0,
+        "valor": 0.0,
+        "costoVenta": null,
+        "retorno": 0.0,
+        "frecuencia": 1.95,
+        "ctr": 1.24,
+        "semaforo": "datos"
       },
       {
         "id": "120255605786480616",
         "nombre": "S57 · PROMO-I3 Promo extendida · Hasta el 31/12",
         "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 11.17,
-        "compras": 0,
-        "valor": 0.0,
-        "costoVenta": null,
-        "retorno": 0.0,
-        "frecuencia": 1.9,
-        "ctr": 0.51,
-        "semaforo": "datos"
-      },
-      {
-        "id": "120255605786440616",
-        "nombre": "S57 · PROMO-V2 ¿Te quedaste sin tu kit? · La promo sigue",
-        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
-        "estado": "ACTIVE",
-        "gasto": 7.56,
+        "estado": "PAUSED",
+        "gasto": 7.73,
         "compras": 1,
-        "valor": 35.01,
-        "costoVenta": 7.56,
-        "retorno": 4.63,
+        "valor": 76.12,
+        "costoVenta": 7.73,
+        "retorno": 9.85,
         "frecuencia": 1.78,
-        "ctr": 0.59,
+        "ctr": 0.61,
         "semaforo": "medio"
       },
       {
@@ -418,13 +411,13 @@
         "nombre": "S58 · EVG-V1 Ritual 5 pasos · Así se ahúma",
         "campana": "EVG 1 · Gente nueva · Amplio AR 25+ · Ritual · ABO · Puja US$22",
         "estado": "ACTIVE",
-        "gasto": 6.48,
+        "gasto": 6.82,
         "compras": 0,
         "valor": 0.0,
         "costoVenta": null,
         "retorno": 0.0,
-        "frecuencia": 1.33,
-        "ctr": 1.07,
+        "frecuencia": 1.35,
+        "ctr": 1.02,
         "semaforo": "datos"
       },
       {
@@ -432,34 +425,48 @@
         "nombre": "S58 · EVG-V1 Ritual 5 pasos · Así se ahúma",
         "campana": "EVG 2 · Gente nueva · Similar a compradores 30-60 · ABO · Puja US$22",
         "estado": "ACTIVE",
-        "gasto": 5.76,
+        "gasto": 6.7,
         "compras": 1,
         "valor": 61.13,
-        "costoVenta": 5.76,
-        "retorno": 10.61,
-        "frecuencia": 1.5,
-        "ctr": 1.94,
+        "costoVenta": 6.7,
+        "retorno": 9.12,
+        "frecuencia": 1.56,
+        "ctr": 1.97,
         "semaforo": "medio"
+      },
+      {
+        "id": "120255605786440616",
+        "nombre": "S57 · PROMO-V2 ¿Te quedaste sin tu kit? · La promo sigue",
+        "campana": "BIDCAP 2 · Navidad · Creadoras + Urgencia · CBO US$200 · Puja US$22",
+        "estado": "PAUSED",
+        "gasto": 5.06,
+        "compras": 0,
+        "valor": 0.0,
+        "costoVenta": null,
+        "retorno": 0.0,
+        "frecuencia": 1.67,
+        "ctr": 0.54,
+        "semaforo": "datos"
       }
     ],
     "analisis": {
-      "titular": "La inversión en Meta cayó 91% la última semana (US$200 contra US$2.299) y las compras bajaron de 112 a 15.",
+      "titular": "La inversión en Meta cayó 91% la última semana (US$165 contra US$1.792) y las compras bajaron de 92 a 13.",
       "bien": [
-        "Cada venta costó US$13,32 contra US$20,53 la semana anterior.",
-        "Por cada US$1 invertido volvieron US$6,04, contra US$3,68 la semana anterior.",
-        "«Extendimos la promo · Todo diciembre» en video (campaña de creadoras) trajo 3 compras con US$18 y por cada US$1 volvieron US$16,71; «Lleva más, paga menos» trajo 2 compras con US$19 y devolvió US$10,96 por cada US$1."
+        "Cada venta costó US$12,70 contra US$19,48 la semana anterior.",
+        "Por cada US$1 invertido volvieron US$6,57, contra US$3,78 la semana anterior.",
+        "«Extendimos la promo · Todo diciembre» en video (campaña de creadoras) trajo 3 compras con US$12,65 y por cada US$1 volvieron US$24; «Lleva más, paga menos» trajo 2 compras con US$18 y devolvió US$11,47 por cada US$1."
       ],
       "mal": [
-        "El volumen se desplomó: 15 compras y US$1.208 en ventas contra 112 compras y US$8.463 la semana anterior.",
-        "«Promo extendida · Hasta el 31/12» en video fue el que más gastó (US$30,77) y trajo una sola compra.",
-        "«Extendimos la promo» en la campaña de puja US$18 gastó US$18,11 sin ninguna venta, y «Promo extendida» en imagen gastó US$11,17 también sin ventas."
+        "El volumen se desplomó: 13 compras y US$1.086 en ventas contra 92 compras y US$6.773 la semana anterior; el 31/12 se invirtieron solo US$12,76.",
+        "«Promo extendida · Hasta el 31/12» en video fue el que más gastó (US$28,65) y trajo una sola compra.",
+        "De los 12 anuncios con gasto, 8 son de la promo de diciembre y figuran pausados; quedan activos solo los de «Ritual 5 pasos» y «Esperá, no lo tomes»."
       ],
       "proximos": [
-        "Proponemos llevar presupuesto a «Extendimos la promo · Todo diciembre» en video, «¿Te quedaste sin tu kit?» en imagen y «Lleva más, paga menos», que devolvieron más de US$7 por cada US$1.",
-        "Proponemos frenar o reemplazar los anuncios de la promo de diciembre, que termina hoy 31/12, y revisar las versiones sin ventas.",
-        "Proponemos darle más tiempo y presupuesto a los anuncios nuevos de «Ritual 5 pasos» y «Esperá, no lo tomes», que ya trajeron compras con poco gasto."
+        "Proponemos subir el presupuesto de los anuncios activos de «Ritual 5 pasos» y «Esperá, no lo tomes», que ya trajeron compras con poco gasto, para recuperar volumen en enero.",
+        "Proponemos armar una versión de enero de «Lleva más, paga menos» y de «Extendimos la promo» en video, los dos que más devolvieron por cada US$1.",
+        "Proponemos revisar «Ritual 5 pasos» en el público amplio, que gastó US$6,82 sin ventas, antes de darle más presupuesto."
       ]
     }
   },
-  "resumen": "Diciembre lleva $70,5 millones facturados con 581 ventas, 51% más que noviembre; en Meta la última semana bajó a 15 compras contra 112 la anterior."
+  "resumen": "Diciembre cerró con $70,8 millones facturados y 583 ventas, 52% más que noviembre; en Meta la última semana bajó a 13 compras contra 92 la anterior."
 }

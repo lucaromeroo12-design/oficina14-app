@@ -1,12 +1,6 @@
 {
-  "actualizado": "2026-12-31T07:43:15-03:00",
+  "actualizado": "2027-01-01T07:43:30-03:00",
   "metricas": [
-    {
-      "mes": "2025-12",
-      "facturacion": 0,
-      "ventas": 0,
-      "fuente": "Shopify"
-    },
     {
       "mes": "2026-01",
       "facturacion": 0,
@@ -77,6 +71,12 @@
       "mes": "2026-12",
       "facturacion": 0,
       "ventas": 0,
+      "fuente": "Shopify"
+    },
+    {
+      "mes": "2027-01",
+      "facturacion": 0,
+      "ventas": 0,
       "fuente": "Shopify",
       "nota": "parcial"
     }
@@ -84,14 +84,14 @@
   "conexiones": {
     "shopify": {
       "estado": "activa",
-      "nota": "Ventas totales y pedidos por mes con ShopifyQL (ARS). La tienda que devuelve el conector es t0vngg-ap.myshopify.com (\"My Store\"), sin el dominio oficina14.com: conviene confirmar que sea la correcta.",
-      "ultima": "2026-12-31T07:43:15-03:00"
+      "nota": "Ventas totales y pedidos por mes con ShopifyQL (ARS): sin ventas registradas. La tienda que devuelve el conector es t0vngg-ap.myshopify.com (\"My Store\"), sin el dominio oficina14.com: conviene confirmar que sea la correcta.",
+      "ultima": "2027-01-01T07:43:30-03:00"
     },
     "instagram": {
       "estado": "error",
       "nota": "Metricool no tiene ninguna red conectada para esta cuenta; no se pudieron leer seguidores ni alcance.",
-      "ultima": "2026-12-31T07:43:15-03:00"
+      "ultima": "2027-01-01T07:43:30-03:00"
     }
   },
-  "resumen": "La tienda no registra ventas en los últimos 13 meses (0 pedidos de diciembre 2025 a hoy)."
+  "resumen": "La tienda no registra ventas en los últimos 13 meses (0 pedidos de enero 2026 a hoy)."
 }
